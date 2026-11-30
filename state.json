@@ -1,8 +1,8 @@
 {
  "version": 1,
  "start_capital": 500000,
- "cash": 425085.5,
- "next_amount": 10500.0,
+ "cash": 436957.49,
+ "next_amount": 11025.0,
  "positions": [
   {
    "symbol": "RAIN",
@@ -20,8 +20,8 @@
    "buy_charges": 11.93,
    "target": 181.42,
    "stop": 140.19,
-   "last_price": 163.51,
-   "last_checked": "2026-11-27T15:25:00+05:30"
+   "last_price": 165.11,
+   "last_checked": "2026-11-30T09:40:00+05:30"
   },
   {
    "symbol": "FCL",
@@ -39,8 +39,8 @@
    "buy_charges": 12.49,
    "target": 48.88,
    "stop": 37.77,
-   "last_price": 42.76,
-   "last_checked": "2026-11-27T15:25:00+05:30"
+   "last_price": 44.02,
+   "last_checked": "2026-11-30T09:40:00+05:30"
   },
   {
    "symbol": "MANAPPURAM",
@@ -58,8 +58,8 @@
    "buy_charges": 12.69,
    "target": 309.65,
    "stop": 239.28,
-   "last_price": 278.4,
-   "last_checked": "2026-11-27T15:25:00+05:30"
+   "last_price": 281.1,
+   "last_checked": "2026-11-30T09:40:00+05:30"
   },
   {
    "symbol": "PAISALO",
@@ -77,8 +77,8 @@
    "buy_charges": 12.47,
    "target": 80.32,
    "stop": 62.07,
-   "last_price": 72.29,
-   "last_checked": "2026-11-27T15:25:00+05:30"
+   "last_price": 73.75,
+   "last_checked": "2026-11-30T09:40:00+05:30"
   },
   {
    "symbol": "NATIONALUM",
@@ -96,8 +96,8 @@
    "buy_charges": 12.65,
    "target": 317.13,
    "stop": 245.06,
-   "last_price": 304.55,
-   "last_checked": "2026-11-27T15:25:00+05:30"
+   "last_price": 303.2,
+   "last_checked": "2026-11-30T09:40:00+05:30"
   },
   {
    "symbol": "IDEA",
@@ -115,27 +115,8 @@
    "buy_charges": 12.46,
    "target": 12.74,
    "stop": 9.84,
-   "last_price": 11.55,
-   "last_checked": "2026-11-27T15:25:00+05:30"
-  },
-  {
-   "symbol": "STLTECH",
-   "ticker": "STLTECH.NS",
-   "name": "Sterlite Technologies Ltd.",
-   "group": "Nifty Smallcap 100",
-   "mcap_cr": 29770,
-   "rsi": 28.7,
-   "ret_1y_pct": 433.2,
-   "buy_date": "2026-11-26",
-   "buy_time": "2026-11-26T09:40:00+05:30",
-   "buy_price": 579.95,
-   "qty": 19,
-   "invested": 11019.05,
-   "buy_charges": 13.07,
-   "target": 637.95,
-   "stop": 492.96,
-   "last_price": 618.85,
-   "last_checked": "2026-11-27T15:25:00+05:30"
+   "last_price": 11.62,
+   "last_checked": "2026-11-30T09:40:00+05:30"
   }
  ],
  "trades": [
@@ -184,27 +165,65 @@
    "profit_loss": -1618.17,
    "profit_pct": -15.34,
    "reason": "stoploss"
+  },
+  {
+   "symbol": "STLTECH",
+   "name": "Sterlite Technologies Ltd.",
+   "group": "Nifty Smallcap 100",
+   "mcap_cr": 29770,
+   "buy_date": "2026-11-26",
+   "qty": 19,
+   "buy_price": 579.95,
+   "buy_amount": 11019.05,
+   "buy_charges": 13.07,
+   "total_cost": 11032.12,
+   "sell_date": "2026-11-30",
+   "sell_time": "2026-11-30T09:15:00+05:30",
+   "sell_price": 637.95,
+   "sell_amount": 12121.05,
+   "sell_charges": 28.49,
+   "days_held": 4,
+   "tax": 220.57,
+   "net_cash": 11871.99,
+   "profit_loss": 839.87,
+   "profit_pct": 7.61,
+   "reason": "target"
   }
  ],
  "today_list": {
   "date": "2026-11-30",
-  "created_at": "2026-11-30T07:42:19+05:30",
+  "created_at": "2026-11-30T09:41:55+05:30",
   "scanned": 2423,
   "mcap_unknown": [],
-  "items": [],
+  "items": [
+   {
+    "symbol": "HFCL",
+    "ticker": "HFCL.NS",
+    "name": "HFCL Ltd.",
+    "group": "Nifty Smallcap 100",
+    "rsi": 34.9,
+    "ret_1y_pct": 151.0,
+    "mcap_cr": 26956,
+    "close": 176.15,
+    "volume": 15719806,
+    "plan_qty": 63,
+    "plan_cost": 11097.45,
+    "status": "pending"
+   }
+  ],
   "funnel": {
    "universe": 2423,
    "data": 2423,
-   "rsi": 192,
-   "volume": 9,
+   "rsi": 145,
+   "volume": 8,
    "circuit": 8,
-   "return": 0,
-   "mcap": 0,
-   "final": 0
+   "return": 1,
+   "mcap": 1,
+   "final": 1
   },
-  "scan_no": 1,
-  "live_prices": false,
-  "last_scan_at": "2026-11-30T07:42:19+05:30"
+  "scan_no": 2,
+  "live_prices": true,
+  "last_scan_at": "2026-11-30T09:41:55+05:30"
  },
  "list_history": [
   {
@@ -1245,31 +1264,31 @@
  "daily": {
   "scan_done": "2026-11-30",
   "sel_counter": 0,
-  "buy_done": "2026-11-27",
+  "buy_done": "2026-11-30",
   "eod_done": "2026-11-27",
   "rescan_needed": null,
-  "last_scan_at": "2026-11-30T07:42:19+05:30",
+  "last_scan_at": "2026-11-30T09:41:55+05:30",
   "holiday": "2026-11-24"
  },
  "summary": {
-  "total_actual_pl": -832.64,
-  "unrealized_pl_approx": 605.44,
-  "closed_trades": 2,
-  "wins": 1,
+  "total_actual_pl": 7.23,
+  "unrealized_pl_approx": 588.94,
+  "closed_trades": 3,
+  "wins": 2,
   "losses": 1,
-  "win_rate_pct": 50.0,
-  "open_positions": 7,
+  "win_rate_pct": 66.7,
+  "open_positions": 6,
   "max_positions": 10,
-  "invested_open": 73994.1,
-  "cash": 425085.5,
-  "portfolio_value": 499685.04,
+  "invested_open": 62975.05,
+  "cash": 436957.49,
+  "portfolio_value": 500521.48,
   "start_capital": 500000,
-  "next_amount": 10500.0,
-  "total_tax_paid": 206.3,
-  "total_charges_paid": 77.64,
+  "next_amount": 11025.0,
+  "total_tax_paid": 426.87,
+  "total_charges_paid": 119.2,
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-11-30T09:27:40+05:30",
+ "updated_at": "2026-11-30T09:41:55+05:30",
  "tg_offset": 912526879
 }
