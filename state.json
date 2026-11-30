@@ -20,8 +20,8 @@
    "buy_charges": 11.93,
    "target": 181.42,
    "stop": 140.19,
-   "last_price": 165.7,
-   "last_checked": "2026-11-30T13:35:00+05:30"
+   "last_price": 166.01,
+   "last_checked": "2026-11-30T13:45:00+05:30"
   },
   {
    "symbol": "FCL",
@@ -39,8 +39,8 @@
    "buy_charges": 12.49,
    "target": 48.88,
    "stop": 37.77,
-   "last_price": 46.1,
-   "last_checked": "2026-11-30T13:35:00+05:30"
+   "last_price": 48.6,
+   "last_checked": "2026-11-30T13:45:00+05:30"
   },
   {
    "symbol": "MANAPPURAM",
@@ -58,8 +58,8 @@
    "buy_charges": 12.69,
    "target": 309.65,
    "stop": 239.28,
-   "last_price": 269.65,
-   "last_checked": "2026-11-30T13:35:00+05:30"
+   "last_price": 268.7,
+   "last_checked": "2026-11-30T13:45:00+05:30"
   },
   {
    "symbol": "PAISALO",
@@ -77,8 +77,8 @@
    "buy_charges": 12.47,
    "target": 80.32,
    "stop": 62.07,
-   "last_price": 74.34,
-   "last_checked": "2026-11-30T13:35:00+05:30"
+   "last_price": 74.82,
+   "last_checked": "2026-11-30T13:45:00+05:30"
   },
   {
    "symbol": "NATIONALUM",
@@ -96,8 +96,8 @@
    "buy_charges": 12.65,
    "target": 317.13,
    "stop": 245.06,
-   "last_price": 301.3,
-   "last_checked": "2026-11-30T13:35:00+05:30"
+   "last_price": 301.25,
+   "last_checked": "2026-11-30T13:45:00+05:30"
   },
   {
    "symbol": "IDEA",
@@ -116,7 +116,7 @@
    "target": 12.74,
    "stop": 9.84,
    "last_price": 11.57,
-   "last_checked": "2026-11-30T13:35:00+05:30"
+   "last_checked": "2026-11-30T13:45:00+05:30"
   },
   {
    "symbol": "CGCL",
@@ -134,8 +134,8 @@
    "buy_charges": 13.14,
    "target": 248.6,
    "stop": 192.1,
-   "last_price": 226.05,
-   "last_checked": "2026-11-30T13:35:00+05:30"
+   "last_price": 226.15,
+   "last_checked": "2026-11-30T13:45:00+05:30"
   }
  ],
  "trades": [
@@ -236,7 +236,7 @@
   "funnel": {
    "universe": 2423,
    "data": 2423,
-   "rsi": 157,
+   "rsi": 163,
    "volume": 8,
    "circuit": 8,
    "return": 0,
@@ -245,7 +245,7 @@
   },
   "scan_no": 3,
   "live_prices": true,
-  "last_scan_at": "2026-11-30T13:21:56+05:30"
+  "last_scan_at": "2026-11-30T13:50:15+05:30"
  },
  "list_history": [
   {
@@ -1289,12 +1289,12 @@
   "buy_done": "2026-11-30",
   "eod_done": "2026-11-27",
   "rescan_needed": null,
-  "last_scan_at": "2026-11-30T13:21:56+05:30",
+  "last_scan_at": "2026-11-30T13:50:15+05:30",
   "holiday": "2026-11-24"
  },
  "summary": {
   "total_actual_pl": 7.23,
-  "unrealized_pl_approx": 654.55,
+  "unrealized_pl_approx": 1302.03,
   "closed_trades": 3,
   "wins": 2,
   "losses": 1,
@@ -1303,7 +1303,7 @@
   "max_positions": 10,
   "invested_open": 74049.05,
   "cash": 425870.35,
-  "portfolio_value": 500573.95,
+  "portfolio_value": 501221.43,
   "start_capital": 500000,
   "next_amount": 11025.0,
   "total_tax_paid": 426.87,
@@ -1311,6 +1311,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-11-30T13:35:27+05:30",
+ "updated_at": "2026-11-30T13:50:15+05:30",
  "tg_offset": 912526880
 }
