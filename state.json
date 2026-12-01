@@ -1,7 +1,7 @@
 {
  "version": 1,
  "start_capital": 500000,
- "cash": 437216.51,
+ "cash": 425610.32,
  "next_amount": 11576.25,
  "positions": [
   {
@@ -20,8 +20,8 @@
    "buy_charges": 11.93,
    "target": 181.42,
    "stop": 140.19,
-   "last_price": 166.14,
-   "last_checked": "2026-11-30T15:25:00+05:30"
+   "last_price": 169.65,
+   "last_checked": "2026-12-01T09:35:00+05:30"
   },
   {
    "symbol": "MANAPPURAM",
@@ -39,8 +39,8 @@
    "buy_charges": 12.69,
    "target": 309.65,
    "stop": 239.28,
-   "last_price": 265.0,
-   "last_checked": "2026-11-30T15:25:00+05:30"
+   "last_price": 266.15,
+   "last_checked": "2026-12-01T09:30:00+05:30"
   },
   {
    "symbol": "PAISALO",
@@ -58,8 +58,8 @@
    "buy_charges": 12.47,
    "target": 80.32,
    "stop": 62.07,
-   "last_price": 73.15,
-   "last_checked": "2026-11-30T15:25:00+05:30"
+   "last_price": 74.1,
+   "last_checked": "2026-12-01T09:30:00+05:30"
   },
   {
    "symbol": "NATIONALUM",
@@ -77,8 +77,8 @@
    "buy_charges": 12.65,
    "target": 317.13,
    "stop": 245.06,
-   "last_price": 313.25,
-   "last_checked": "2026-11-30T15:25:00+05:30"
+   "last_price": 305.2,
+   "last_checked": "2026-12-01T09:30:00+05:30"
   },
   {
    "symbol": "IDEA",
@@ -96,8 +96,8 @@
    "buy_charges": 12.46,
    "target": 12.74,
    "stop": 9.84,
-   "last_price": 11.64,
-   "last_checked": "2026-11-30T15:25:00+05:30"
+   "last_price": 11.61,
+   "last_checked": "2026-12-01T09:35:00+05:30"
   },
   {
    "symbol": "CGCL",
@@ -115,8 +115,27 @@
    "buy_charges": 13.14,
    "target": 248.6,
    "stop": 192.1,
-   "last_price": 223.75,
-   "last_checked": "2026-11-30T15:25:00+05:30"
+   "last_price": 225.06,
+   "last_checked": "2026-12-01T09:35:00+05:30"
+  },
+  {
+   "symbol": "FCL",
+   "ticker": "FCL.NS",
+   "name": "Fineotex Chemical Limited",
+   "group": "Index ke bahar",
+   "mcap_cr": 5577,
+   "rsi": 34.9,
+   "ret_1y_pct": 76.6,
+   "buy_date": "2026-12-01",
+   "buy_time": "2026-12-01T09:15:00+05:30",
+   "buy_price": 47.51,
+   "qty": 244,
+   "invested": 11592.44,
+   "buy_charges": 13.75,
+   "target": 52.26,
+   "stop": 40.38,
+   "last_price": 47.13,
+   "last_checked": "2026-12-01T09:35:00+05:30"
   }
  ],
  "trades": [
@@ -215,41 +234,38 @@
  ],
  "today_list": {
   "date": "2026-12-01",
-  "created_at": "2026-12-01T07:09:25+05:30",
+  "created_at": "2026-12-01T09:36:08+05:30",
   "scanned": 2423,
   "mcap_unknown": [],
   "items": [
    {
-    "symbol": "FCL",
-    "ticker": "FCL.NS",
-    "name": "Fineotex Chemical Limited",
-    "group": "Index ke bahar",
-    "rsi": 34.9,
-    "ret_1y_pct": 76.6,
-    "mcap_cr": 5577,
-    "close": 42.7,
-    "volume": 5352023,
-    "plan_qty": 272,
-    "plan_cost": 11614.4,
-    "status": "selected",
-    "sel_order": 1,
-    "selected_at": "2026-12-01T07:22:30+05:30",
-    "pre_open": true
+    "symbol": "ADANIGREEN",
+    "ticker": "ADANIGREEN.NS",
+    "name": "Adani Green Energy Limited",
+    "group": "Nifty Next 50",
+    "rsi": 34.3,
+    "ret_1y_pct": 19.2,
+    "mcap_cr": 204151,
+    "close": 1237.7,
+    "volume": 29605736,
+    "plan_qty": 10,
+    "plan_cost": 12377.0,
+    "status": "pending"
    }
   ],
   "funnel": {
    "universe": 2423,
-   "data": 2422,
-   "rsi": 190,
-   "volume": 10,
-   "circuit": 9,
+   "data": 2423,
+   "rsi": 134,
+   "volume": 7,
+   "circuit": 7,
    "return": 1,
    "mcap": 1,
    "final": 1
   },
-  "scan_no": 1,
-  "live_prices": false,
-  "last_scan_at": "2026-12-01T07:09:25+05:30"
+  "scan_no": 2,
+  "live_prices": true,
+  "last_scan_at": "2026-12-01T09:36:08+05:30"
  },
  "list_history": [
   {
@@ -1318,24 +1334,24 @@
  "daily": {
   "scan_done": "2026-12-01",
   "sel_counter": 1,
-  "buy_done": "2026-11-30",
+  "buy_done": "2026-12-01",
   "eod_done": "2026-11-30",
   "rescan_needed": null,
-  "last_scan_at": "2026-12-01T07:09:25+05:30",
+  "last_scan_at": "2026-12-01T09:36:08+05:30",
   "holiday": "2026-11-24"
  },
  "summary": {
   "total_actual_pl": 808.62,
-  "unrealized_pl_approx": 332.85,
+  "unrealized_pl_approx": 373.87,
   "closed_trades": 4,
   "wins": 3,
   "losses": 1,
   "win_rate_pct": 75.0,
-  "open_positions": 6,
+  "open_positions": 7,
   "max_positions": 10,
-  "invested_open": 63516.77,
-  "cash": 437216.51,
-  "portfolio_value": 501066.13,
+  "invested_open": 75109.21,
+  "cash": 425610.32,
+  "portfolio_value": 501093.4,
   "start_capital": 500000,
   "next_amount": 11576.25,
   "total_tax_paid": 637.34,
@@ -1343,6 +1359,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-01T09:21:46+05:30",
+ "updated_at": "2026-12-01T09:36:08+05:30",
  "tg_offset": 912526881
 }
