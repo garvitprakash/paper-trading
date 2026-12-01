@@ -20,8 +20,8 @@
    "buy_charges": 11.93,
    "target": 181.42,
    "stop": 140.19,
-   "last_price": 169.65,
-   "last_checked": "2026-12-01T09:35:00+05:30"
+   "last_price": 169.49,
+   "last_checked": "2026-12-01T09:45:00+05:30"
   },
   {
    "symbol": "MANAPPURAM",
@@ -39,8 +39,8 @@
    "buy_charges": 12.69,
    "target": 309.65,
    "stop": 239.28,
-   "last_price": 266.15,
-   "last_checked": "2026-12-01T09:30:00+05:30"
+   "last_price": 267.95,
+   "last_checked": "2026-12-01T09:45:00+05:30"
   },
   {
    "symbol": "PAISALO",
@@ -58,8 +58,8 @@
    "buy_charges": 12.47,
    "target": 80.32,
    "stop": 62.07,
-   "last_price": 74.1,
-   "last_checked": "2026-12-01T09:30:00+05:30"
+   "last_price": 74.0,
+   "last_checked": "2026-12-01T09:45:00+05:30"
   },
   {
    "symbol": "NATIONALUM",
@@ -77,8 +77,8 @@
    "buy_charges": 12.65,
    "target": 317.13,
    "stop": 245.06,
-   "last_price": 305.2,
-   "last_checked": "2026-12-01T09:30:00+05:30"
+   "last_price": 304.75,
+   "last_checked": "2026-12-01T09:45:00+05:30"
   },
   {
    "symbol": "IDEA",
@@ -96,8 +96,8 @@
    "buy_charges": 12.46,
    "target": 12.74,
    "stop": 9.84,
-   "last_price": 11.61,
-   "last_checked": "2026-12-01T09:35:00+05:30"
+   "last_price": 11.59,
+   "last_checked": "2026-12-01T09:45:00+05:30"
   },
   {
    "symbol": "CGCL",
@@ -115,8 +115,8 @@
    "buy_charges": 13.14,
    "target": 248.6,
    "stop": 192.1,
-   "last_price": 225.06,
-   "last_checked": "2026-12-01T09:35:00+05:30"
+   "last_price": 225.12,
+   "last_checked": "2026-12-01T09:45:00+05:30"
   },
   {
    "symbol": "FCL",
@@ -134,8 +134,8 @@
    "buy_charges": 13.75,
    "target": 52.26,
    "stop": 40.38,
-   "last_price": 47.13,
-   "last_checked": "2026-12-01T09:35:00+05:30"
+   "last_price": 47.17,
+   "last_checked": "2026-12-01T09:45:00+05:30"
   },
   {
    "symbol": "ADANIGREEN",
@@ -153,8 +153,8 @@
    "buy_charges": 14.7,
    "target": 1363.12,
    "stop": 1053.32,
-   "last_price": 1239.2,
-   "last_checked": "2026-12-01T09:35:00+05:30"
+   "last_price": 1221.9,
+   "last_checked": "2026-12-01T09:45:00+05:30"
   }
  ],
  "trades": [
@@ -1364,7 +1364,7 @@
  },
  "summary": {
   "total_actual_pl": 808.62,
-  "unrealized_pl_approx": 373.87,
+  "unrealized_pl_approx": 223.02,
   "closed_trades": 4,
   "wins": 3,
   "losses": 1,
@@ -1373,7 +1373,7 @@
   "max_positions": 10,
   "invested_open": 87501.21,
   "cash": 413203.62,
-  "portfolio_value": 501078.7,
+  "portfolio_value": 500927.85,
   "start_capital": 500000,
   "next_amount": 11576.25,
   "total_tax_paid": 637.34,
@@ -1381,6 +1381,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-01T09:37:39+05:30",
+ "updated_at": "2026-12-01T09:49:33+05:30",
  "tg_offset": 912526882
 }
