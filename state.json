@@ -20,8 +20,8 @@
    "buy_charges": 11.93,
    "target": 181.42,
    "stop": 140.19,
-   "last_price": 163.8,
-   "last_checked": "2026-12-01T15:20:00+05:30"
+   "last_price": 162.86,
+   "last_checked": "2026-12-01T15:25:00+05:30"
   },
   {
    "symbol": "MANAPPURAM",
@@ -58,8 +58,8 @@
    "buy_charges": 12.47,
    "target": 80.32,
    "stop": 62.07,
-   "last_price": 72.9,
-   "last_checked": "2026-12-01T15:20:00+05:30"
+   "last_price": 72.89,
+   "last_checked": "2026-12-01T15:25:00+05:30"
   },
   {
    "symbol": "NATIONALUM",
@@ -115,8 +115,8 @@
    "buy_charges": 13.14,
    "target": 248.6,
    "stop": 192.1,
-   "last_price": 224.81,
-   "last_checked": "2026-12-01T15:20:00+05:30"
+   "last_price": 224.29,
+   "last_checked": "2026-12-01T15:25:00+05:30"
   },
   {
    "symbol": "FCL",
@@ -134,8 +134,8 @@
    "buy_charges": 13.75,
    "target": 52.26,
    "stop": 40.38,
-   "last_price": 47.48,
-   "last_checked": "2026-12-01T15:20:00+05:30"
+   "last_price": 47.34,
+   "last_checked": "2026-12-01T15:25:00+05:30"
   },
   {
    "symbol": "ADANIGREEN",
@@ -1383,7 +1383,7 @@
  },
  "summary": {
   "total_actual_pl": 808.62,
-  "unrealized_pl_approx": 459.38,
+  "unrealized_pl_approx": 340.96,
   "closed_trades": 4,
   "wins": 3,
   "losses": 1,
@@ -1392,7 +1392,7 @@
   "max_positions": 10,
   "invested_open": 100355.21,
   "cash": 400334.37,
-  "portfolio_value": 501148.96,
+  "portfolio_value": 501030.54,
   "start_capital": 500000,
   "next_amount": 11576.25,
   "total_tax_paid": 637.34,
@@ -1400,6 +1400,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-01T15:22:27+05:30",
+ "updated_at": "2026-12-01T15:35:40+05:30",
  "tg_offset": 912526883
 }
