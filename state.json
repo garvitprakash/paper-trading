@@ -214,26 +214,61 @@
   }
  ],
  "today_list": {
-  "date": "2026-11-30",
-  "created_at": "2026-11-30T14:04:29+05:30",
+  "date": "2026-12-01",
+  "created_at": "2026-12-01T07:09:25+05:30",
   "scanned": 2423,
   "mcap_unknown": [],
-  "items": [],
+  "items": [
+   {
+    "symbol": "FCL",
+    "ticker": "FCL.NS",
+    "name": "Fineotex Chemical Limited",
+    "group": "Index ke bahar",
+    "rsi": 34.9,
+    "ret_1y_pct": 76.6,
+    "mcap_cr": 5577,
+    "close": 42.7,
+    "volume": 5352023,
+    "plan_qty": 272,
+    "plan_cost": 11614.4,
+    "status": "pending"
+   }
+  ],
   "funnel": {
    "universe": 2423,
-   "data": 2423,
-   "rsi": 173,
-   "volume": 8,
-   "circuit": 7,
-   "return": 0,
-   "mcap": 0,
-   "final": 0
+   "data": 2422,
+   "rsi": 190,
+   "volume": 10,
+   "circuit": 9,
+   "return": 1,
+   "mcap": 1,
+   "final": 1
   },
-  "scan_no": 4,
-  "live_prices": true,
-  "last_scan_at": "2026-11-30T14:59:22+05:30"
+  "scan_no": 1,
+  "live_prices": false,
+  "last_scan_at": "2026-12-01T07:09:25+05:30"
  },
  "list_history": [
+  {
+   "date": "2026-11-30",
+   "created_at": "2026-11-30T14:04:29+05:30",
+   "scanned": 2423,
+   "mcap_unknown": [],
+   "items": [],
+   "funnel": {
+    "universe": 2423,
+    "data": 2423,
+    "rsi": 173,
+    "volume": 8,
+    "circuit": 7,
+    "return": 0,
+    "mcap": 0,
+    "final": 0
+   },
+   "scan_no": 4,
+   "live_prices": true,
+   "last_scan_at": "2026-11-30T14:59:22+05:30"
+  },
   {
    "date": "2026-11-27",
    "created_at": "2026-11-27T07:42:25+05:30",
@@ -1278,12 +1313,12 @@
   }
  ],
  "daily": {
-  "scan_done": "2026-11-30",
-  "sel_counter": 1,
+  "scan_done": "2026-12-01",
+  "sel_counter": 0,
   "buy_done": "2026-11-30",
   "eod_done": "2026-11-30",
   "rescan_needed": null,
-  "last_scan_at": "2026-11-30T14:59:22+05:30",
+  "last_scan_at": "2026-12-01T07:09:25+05:30",
   "holiday": "2026-11-24"
  },
  "summary": {
@@ -1305,6 +1340,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-01T06:54:45+05:30",
+ "updated_at": "2026-12-01T07:09:25+05:30",
  "tg_offset": 912526880
 }
