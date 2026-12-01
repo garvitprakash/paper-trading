@@ -1,7 +1,7 @@
 {
  "version": 1,
  "start_capital": 500000,
- "cash": 413203.62,
+ "cash": 400334.37,
  "next_amount": 11576.25,
  "positions": [
   {
@@ -155,6 +155,25 @@
    "stop": 1053.32,
    "last_price": 1214.8,
    "last_checked": "2026-12-01T10:15:00+05:30"
+  },
+  {
+   "symbol": "ADANIENSOL",
+   "ticker": "ADANIENSOL.NS",
+   "name": "Adani Energy Solutions Limited",
+   "group": "Nifty Next 50",
+   "mcap_cr": 157150,
+   "rsi": 34.7,
+   "ret_1y_pct": 28.6,
+   "buy_date": "2026-12-01",
+   "buy_time": "2026-12-01T10:15:00+05:30",
+   "buy_price": 1285.4,
+   "qty": 10,
+   "invested": 12854.0,
+   "buy_charges": 15.25,
+   "target": 1413.94,
+   "stop": 1092.59,
+   "last_price": 1285.4,
+   "last_checked": "2026-12-01T10:15:00+05:30"
   }
  ],
  "trades": [
@@ -269,7 +288,10 @@
     "volume": 8674998,
     "plan_qty": 10,
     "plan_cost": 12836.0,
-    "status": "pending"
+    "status": "bought",
+    "sel_order": 3,
+    "selected_at": "2026-12-01T10:17:15+05:30",
+    "pre_open": false
    }
   ],
   "funnel": {
@@ -1352,7 +1374,7 @@
  ],
  "daily": {
   "scan_done": "2026-12-01",
-  "sel_counter": 2,
+  "sel_counter": 3,
   "buy_done": "2026-12-01",
   "eod_done": "2026-11-30",
   "rescan_needed": null,
@@ -1366,11 +1388,11 @@
   "wins": 3,
   "losses": 1,
   "win_rate_pct": 75.0,
-  "open_positions": 8,
+  "open_positions": 9,
   "max_positions": 10,
-  "invested_open": 87501.21,
-  "cash": 413203.62,
-  "portfolio_value": 500908.72,
+  "invested_open": 100355.21,
+  "cash": 400334.37,
+  "portfolio_value": 500893.47,
   "start_capital": 500000,
   "next_amount": 11576.25,
   "total_tax_paid": 637.34,
@@ -1378,6 +1400,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-01T10:17:11+05:30",
- "tg_offset": 912526882
+ "updated_at": "2026-12-01T10:17:15+05:30",
+ "tg_offset": 912526883
 }
