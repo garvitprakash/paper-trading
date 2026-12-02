@@ -58,8 +58,8 @@
    "buy_charges": 12.47,
    "target": 80.32,
    "stop": 62.07,
-   "last_price": 72.46,
-   "last_checked": "2026-12-02T11:45:00+05:30"
+   "last_price": 72.49,
+   "last_checked": "2026-12-02T11:50:00+05:30"
   },
   {
    "symbol": "NATIONALUM",
@@ -1448,7 +1448,7 @@
  },
  "summary": {
   "total_actual_pl": 808.62,
-  "unrealized_pl_approx": -911.53,
+  "unrealized_pl_approx": -907.21,
   "closed_trades": 4,
   "wins": 3,
   "losses": 1,
@@ -1457,7 +1457,7 @@
   "max_positions": 10,
   "invested_open": 111963.77,
   "cash": 388712.04,
-  "portfolio_value": 499764.28,
+  "portfolio_value": 499768.6,
   "start_capital": 500000,
   "next_amount": 11576.25,
   "total_tax_paid": 637.34,
@@ -1465,6 +1465,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-02T11:50:33+05:30",
+ "updated_at": "2026-12-02T11:50:58+05:30",
  "tg_offset": 912526884
 }
