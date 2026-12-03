@@ -59,7 +59,7 @@
    "target": 80.32,
    "stop": 62.07,
    "last_price": 72.99,
-   "last_checked": "2026-12-03T11:25:00+05:30"
+   "last_checked": "2026-12-03T11:30:00+05:30"
   },
   {
    "symbol": "NATIONALUM",
@@ -1481,6 +1481,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-03T11:30:10+05:30",
+ "updated_at": "2026-12-03T11:30:37+05:30",
  "tg_offset": 912526884
 }
