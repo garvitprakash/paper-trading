@@ -96,8 +96,8 @@
    "buy_charges": 12.46,
    "target": 12.74,
    "stop": 9.84,
-   "last_price": 11.93,
-   "last_checked": "2026-12-04T15:10:00+05:30"
+   "last_price": 11.94,
+   "last_checked": "2026-12-04T15:25:00+05:30"
   },
   {
    "symbol": "CGCL",
@@ -154,7 +154,7 @@
    "target": 1363.12,
    "stop": 1053.32,
    "last_price": 1200.0,
-   "last_checked": "2026-12-04T15:15:00+05:30"
+   "last_checked": "2026-12-04T15:25:00+05:30"
   },
   {
    "symbol": "ADANIENSOL",
@@ -1467,20 +1467,28 @@
    "cash": 388712.04,
    "portfolio_value": 500312.22,
    "open_positions": 10
+  },
+  {
+   "date": "2026-12-04",
+   "total_actual_pl": 808.62,
+   "unrealized_pl_approx": -968.46,
+   "cash": 388712.04,
+   "portfolio_value": 499707.35,
+   "open_positions": 10
   }
  ],
  "daily": {
   "scan_done": "2026-12-04",
   "sel_counter": 1,
   "buy_done": "2026-12-04",
-  "eod_done": "2026-12-03",
+  "eod_done": "2026-12-04",
   "rescan_needed": null,
   "last_scan_at": "2026-12-02T10:04:30+05:30",
   "holiday": "2026-11-24"
  },
  "summary": {
   "total_actual_pl": 808.62,
-  "unrealized_pl_approx": -977.53,
+  "unrealized_pl_approx": -968.46,
   "closed_trades": 4,
   "wins": 3,
   "losses": 1,
@@ -1489,7 +1497,7 @@
   "max_positions": 10,
   "invested_open": 111963.77,
   "cash": 388712.04,
-  "portfolio_value": 499698.28,
+  "portfolio_value": 499707.35,
   "start_capital": 500000,
   "next_amount": 11576.25,
   "total_tax_paid": 637.34,
@@ -1497,6 +1505,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-04T15:38:11+05:30",
+ "updated_at": "2026-12-04T15:51:33+05:30",
  "tg_offset": 912526884
 }
