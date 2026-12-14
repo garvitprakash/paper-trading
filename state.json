@@ -294,26 +294,46 @@
   }
  ],
  "today_list": {
-  "date": "2026-12-11",
-  "created_at": "2026-12-11T15:09:27+05:30",
+  "date": "2026-12-14",
+  "created_at": "2026-12-14T07:43:38+05:30",
   "scanned": 2430,
   "mcap_unknown": [],
   "items": [],
   "funnel": {
    "universe": 2430,
    "data": 2430,
-   "rsi": 225,
-   "volume": 13,
-   "circuit": 13,
+   "rsi": 242,
+   "volume": 16,
+   "circuit": 16,
    "return": 0,
    "mcap": 0,
    "final": 0
   },
-  "scan_no": 2,
-  "live_prices": true,
-  "last_scan_at": "2026-12-11T15:09:27+05:30"
+  "scan_no": 1,
+  "live_prices": false,
+  "last_scan_at": "2026-12-14T07:43:38+05:30"
  },
  "list_history": [
+  {
+   "date": "2026-12-11",
+   "created_at": "2026-12-11T15:09:27+05:30",
+   "scanned": 2430,
+   "mcap_unknown": [],
+   "items": [],
+   "funnel": {
+    "universe": 2430,
+    "data": 2430,
+    "rsi": 225,
+    "volume": 13,
+    "circuit": 13,
+    "return": 0,
+    "mcap": 0,
+    "final": 0
+   },
+   "scan_no": 2,
+   "live_prices": true,
+   "last_scan_at": "2026-12-11T15:09:27+05:30"
+  },
   {
    "date": "2026-12-10",
    "created_at": "2026-12-10T07:08:46+05:30",
@@ -1286,26 +1306,6 @@
    "scan_no": 1,
    "live_prices": false,
    "last_scan_at": "2026-11-02T14:51:57+05:30"
-  },
-  {
-   "date": "2026-10-30",
-   "created_at": "2026-10-30T09:00:25+05:30",
-   "scanned": 2360,
-   "mcap_unknown": [],
-   "items": [],
-   "funnel": {
-    "universe": 2360,
-    "data": 2360,
-    "rsi": 655,
-    "volume": 16,
-    "circuit": 16,
-    "return": 0,
-    "mcap": 0,
-    "final": 0
-   },
-   "scan_no": 1,
-   "live_prices": false,
-   "last_scan_at": "2026-10-30T14:34:55+05:30"
   }
  ],
  "snapshots": [
@@ -1567,12 +1567,12 @@
   }
  ],
  "daily": {
-  "scan_done": "2026-12-11",
-  "sel_counter": 1,
+  "scan_done": "2026-12-14",
+  "sel_counter": 0,
   "buy_done": "2026-12-11",
   "eod_done": "2026-12-11",
   "rescan_needed": null,
-  "last_scan_at": "2026-12-11T15:09:27+05:30",
+  "last_scan_at": "2026-12-14T07:43:38+05:30",
   "holiday": "2026-11-24"
  },
  "summary": {
@@ -1594,6 +1594,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-11T15:49:09+05:30",
+ "updated_at": "2026-12-14T07:43:38+05:30",
  "tg_offset": 912526884
 }
