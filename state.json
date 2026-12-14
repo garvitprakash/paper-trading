@@ -1615,13 +1615,21 @@
    "cash": 400643.22,
    "portfolio_value": 499946.18,
    "open_positions": 9
+  },
+  {
+   "date": "2026-12-14",
+   "total_actual_pl": 1652.66,
+   "unrealized_pl_approx": -1794.69,
+   "cash": 388375.79,
+   "portfolio_value": 499723.77,
+   "open_positions": 10
   }
  ],
  "daily": {
   "scan_done": "2026-12-14",
   "sel_counter": 1,
   "buy_done": "2026-12-14",
-  "eod_done": "2026-12-11",
+  "eod_done": "2026-12-14",
   "rescan_needed": null,
   "last_scan_at": "2026-12-14T11:11:42+05:30",
   "holiday": "2026-11-24"
@@ -1645,6 +1653,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-14T15:37:00+05:30",
+ "updated_at": "2026-12-14T15:50:10+05:30",
  "tg_offset": 912526885
 }
