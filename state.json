@@ -20,8 +20,8 @@
    "buy_charges": 11.93,
    "target": 181.42,
    "stop": 140.19,
-   "last_price": 157.58,
-   "last_checked": "2026-12-14T09:55:00+05:30"
+   "last_price": 158.55,
+   "last_checked": "2026-12-14T10:10:00+05:30"
   },
   {
    "symbol": "MANAPPURAM",
@@ -39,8 +39,8 @@
    "buy_charges": 12.69,
    "target": 309.65,
    "stop": 239.28,
-   "last_price": 262.05,
-   "last_checked": "2026-12-14T09:55:00+05:30"
+   "last_price": 261.25,
+   "last_checked": "2026-12-14T10:10:00+05:30"
   },
   {
    "symbol": "PAISALO",
@@ -58,8 +58,8 @@
    "buy_charges": 12.47,
    "target": 80.32,
    "stop": 62.07,
-   "last_price": 74.14,
-   "last_checked": "2026-12-14T09:55:00+05:30"
+   "last_price": 73.62,
+   "last_checked": "2026-12-14T10:10:00+05:30"
   },
   {
    "symbol": "NATIONALUM",
@@ -78,7 +78,7 @@
    "target": 317.13,
    "stop": 245.06,
    "last_price": 298.25,
-   "last_checked": "2026-12-14T09:55:00+05:30"
+   "last_checked": "2026-12-14T10:10:00+05:30"
   },
   {
    "symbol": "IDEA",
@@ -96,8 +96,8 @@
    "buy_charges": 12.46,
    "target": 12.74,
    "stop": 9.84,
-   "last_price": 11.7,
-   "last_checked": "2026-12-14T09:55:00+05:30"
+   "last_price": 11.68,
+   "last_checked": "2026-12-14T10:10:00+05:30"
   },
   {
    "symbol": "FCL",
@@ -115,8 +115,8 @@
    "buy_charges": 13.75,
    "target": 52.26,
    "stop": 40.38,
-   "last_price": 46.31,
-   "last_checked": "2026-12-14T09:55:00+05:30"
+   "last_price": 46.83,
+   "last_checked": "2026-12-14T10:10:00+05:30"
   },
   {
    "symbol": "ADANIGREEN",
@@ -134,8 +134,8 @@
    "buy_charges": 14.7,
    "target": 1363.12,
    "stop": 1053.32,
-   "last_price": 1158.8,
-   "last_checked": "2026-12-14T09:55:00+05:30"
+   "last_price": 1156.7,
+   "last_checked": "2026-12-14T10:10:00+05:30"
   },
   {
    "symbol": "ADANIENSOL",
@@ -153,8 +153,8 @@
    "buy_charges": 15.25,
    "target": 1413.94,
    "stop": 1092.59,
-   "last_price": 1331.9,
-   "last_checked": "2026-12-14T09:55:00+05:30"
+   "last_price": 1332.5,
+   "last_checked": "2026-12-14T10:10:00+05:30"
   },
   {
    "symbol": "IFCI",
@@ -172,8 +172,8 @@
    "buy_charges": 13.77,
    "target": 61.69,
    "stop": 47.67,
-   "last_price": 54.34,
-   "last_checked": "2026-12-14T09:55:00+05:30"
+   "last_price": 54.35,
+   "last_checked": "2026-12-14T10:10:00+05:30"
   }
  ],
  "trades": [
@@ -295,23 +295,52 @@
  ],
  "today_list": {
   "date": "2026-12-14",
-  "created_at": "2026-12-14T07:43:38+05:30",
+  "created_at": "2026-12-14T10:14:18+05:30",
   "scanned": 2430,
   "mcap_unknown": [],
-  "items": [],
+  "items": [
+   {
+    "symbol": "TFCILTD",
+    "ticker": "TFCILTD.NS",
+    "name": "Tourism Finance Corporation of India Limited",
+    "group": "Index ke bahar",
+    "rsi": 31.7,
+    "ret_1y_pct": 136.3,
+    "mcap_cr": 7266,
+    "close": 156.82,
+    "volume": 13045739,
+    "plan_qty": 78,
+    "plan_cost": 12231.96,
+    "status": "pending"
+   },
+   {
+    "symbol": "KARURVYSYA",
+    "ticker": "KARURVYSYA.NS",
+    "name": "Karur Vysya Bank Limited",
+    "group": "Nifty Smallcap 100",
+    "rsi": 34.8,
+    "ret_1y_pct": 30.2,
+    "mcap_cr": 30875,
+    "close": 319.9,
+    "volume": 16901680,
+    "plan_qty": 38,
+    "plan_cost": 12156.2,
+    "status": "pending"
+   }
+  ],
   "funnel": {
    "universe": 2430,
    "data": 2430,
-   "rsi": 228,
-   "volume": 13,
-   "circuit": 13,
-   "return": 0,
-   "mcap": 0,
-   "final": 0
+   "rsi": 231,
+   "volume": 17,
+   "circuit": 17,
+   "return": 2,
+   "mcap": 2,
+   "final": 2
   },
-  "scan_no": 1,
-  "live_prices": false,
-  "last_scan_at": "2026-12-14T09:45:57+05:30"
+  "scan_no": 2,
+  "live_prices": true,
+  "last_scan_at": "2026-12-14T10:14:18+05:30"
  },
  "list_history": [
   {
@@ -1572,12 +1601,12 @@
   "buy_done": "2026-12-14",
   "eod_done": "2026-12-11",
   "rescan_needed": null,
-  "last_scan_at": "2026-12-14T09:45:57+05:30",
+  "last_scan_at": "2026-12-14T10:14:18+05:30",
   "holiday": "2026-11-24"
  },
  "summary": {
   "total_actual_pl": 1652.66,
-  "unrealized_pl_approx": -1541.16,
+  "unrealized_pl_approx": -1491.46,
   "closed_trades": 5,
   "wins": 4,
   "losses": 1,
@@ -1586,7 +1615,7 @@
   "max_positions": 10,
   "invested_open": 100889.77,
   "cash": 400643.22,
-  "portfolio_value": 499991.83,
+  "portfolio_value": 500041.53,
   "start_capital": 500000,
   "next_amount": 12155.06,
   "total_tax_paid": 859.01,
@@ -1594,6 +1623,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-14T09:59:14+05:30",
+ "updated_at": "2026-12-14T10:14:18+05:30",
  "tg_offset": 912526884
 }
