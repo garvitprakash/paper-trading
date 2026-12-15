@@ -1,8 +1,8 @@
 {
  "version": 1,
  "start_capital": 500000,
- "cash": 388375.79,
- "next_amount": 12155.06,
+ "cash": 401578.46,
+ "next_amount": 12762.81,
  "positions": [
   {
    "symbol": "RAIN",
@@ -20,8 +20,8 @@
    "buy_charges": 11.93,
    "target": 181.42,
    "stop": 140.19,
-   "last_price": 153.9,
-   "last_checked": "2026-12-15T09:35:00+05:30"
+   "last_price": 153.82,
+   "last_checked": "2026-12-15T09:45:00+05:30"
   },
   {
    "symbol": "MANAPPURAM",
@@ -39,8 +39,8 @@
    "buy_charges": 12.69,
    "target": 309.65,
    "stop": 239.28,
-   "last_price": 258.3,
-   "last_checked": "2026-12-15T09:35:00+05:30"
+   "last_price": 257.75,
+   "last_checked": "2026-12-15T09:45:00+05:30"
   },
   {
    "symbol": "PAISALO",
@@ -58,8 +58,8 @@
    "buy_charges": 12.47,
    "target": 80.32,
    "stop": 62.07,
-   "last_price": 73.83,
-   "last_checked": "2026-12-15T09:35:00+05:30"
+   "last_price": 73.73,
+   "last_checked": "2026-12-15T09:45:00+05:30"
   },
   {
    "symbol": "NATIONALUM",
@@ -77,8 +77,8 @@
    "buy_charges": 12.65,
    "target": 317.13,
    "stop": 245.06,
-   "last_price": 293.5,
-   "last_checked": "2026-12-15T09:35:00+05:30"
+   "last_price": 294.8,
+   "last_checked": "2026-12-15T09:45:00+05:30"
   },
   {
    "symbol": "IDEA",
@@ -96,8 +96,8 @@
    "buy_charges": 12.46,
    "target": 12.74,
    "stop": 9.84,
-   "last_price": 11.7,
-   "last_checked": "2026-12-15T09:35:00+05:30"
+   "last_price": 11.66,
+   "last_checked": "2026-12-15T09:45:00+05:30"
   },
   {
    "symbol": "FCL",
@@ -115,8 +115,8 @@
    "buy_charges": 13.75,
    "target": 52.26,
    "stop": 40.38,
-   "last_price": 45.87,
-   "last_checked": "2026-12-15T09:35:00+05:30"
+   "last_price": 45.78,
+   "last_checked": "2026-12-15T09:45:00+05:30"
   },
   {
    "symbol": "ADANIGREEN",
@@ -134,8 +134,8 @@
    "buy_charges": 14.7,
    "target": 1363.12,
    "stop": 1053.32,
-   "last_price": 1139.1,
-   "last_checked": "2026-12-15T09:35:00+05:30"
+   "last_price": 1141.2,
+   "last_checked": "2026-12-15T09:45:00+05:30"
   },
   {
    "symbol": "ADANIENSOL",
@@ -153,8 +153,8 @@
    "buy_charges": 15.25,
    "target": 1413.94,
    "stop": 1092.59,
-   "last_price": 1331.9,
-   "last_checked": "2026-12-15T09:35:00+05:30"
+   "last_price": 1335.9,
+   "last_checked": "2026-12-15T09:45:00+05:30"
   },
   {
    "symbol": "IFCI",
@@ -173,26 +173,7 @@
    "target": 61.69,
    "stop": 47.67,
    "last_price": 53.46,
-   "last_checked": "2026-12-15T09:35:00+05:30"
-  },
-  {
-   "symbol": "TFCILTD",
-   "ticker": "TFCILTD.NS",
-   "name": "Tourism Finance Corporation of India Limited",
-   "group": "Index ke bahar",
-   "mcap_cr": 7266,
-   "rsi": 31.7,
-   "ret_1y_pct": 136.3,
-   "buy_date": "2026-12-14",
-   "buy_time": "2026-12-14T11:35:00+05:30",
-   "buy_price": 155.1,
-   "qty": 79,
-   "invested": 12252.9,
-   "buy_charges": 14.53,
-   "target": 170.61,
-   "stop": 131.83,
-   "last_price": 169.28,
-   "last_checked": "2026-12-15T09:35:00+05:30"
+   "last_checked": "2026-12-15T09:45:00+05:30"
   }
  ],
  "trades": [
@@ -310,15 +291,65 @@
    "profit_loss": 844.04,
    "profit_pct": 7.61,
    "reason": "target"
+  },
+  {
+   "symbol": "TFCILTD",
+   "name": "Tourism Finance Corporation of India Limited",
+   "group": "Index ke bahar",
+   "mcap_cr": 7266,
+   "buy_date": "2026-12-14",
+   "qty": 79,
+   "buy_price": 155.1,
+   "buy_amount": 12252.9,
+   "buy_charges": 14.53,
+   "total_cost": 12267.43,
+   "sell_date": "2026-12-15",
+   "sell_time": "2026-12-15T09:40:00+05:30",
+   "sell_price": 170.61,
+   "sell_amount": 13478.19,
+   "sell_charges": 29.9,
+   "days_held": 1,
+   "tax": 245.62,
+   "net_cash": 13202.67,
+   "profit_loss": 935.24,
+   "profit_pct": 7.62,
+   "reason": "target"
   }
  ],
  "today_list": {
   "date": "2026-12-15",
-  "created_at": "2026-12-15T07:10:16+05:30",
-  "scanned": 0,
+  "created_at": "2026-12-15T09:51:28+05:30",
+  "scanned": 2430,
   "mcap_unknown": [],
-  "items": [],
-  "skipped": "full"
+  "items": [
+   {
+    "symbol": "SAIL",
+    "ticker": "SAIL.NS",
+    "name": "Steel Authority of India Limited",
+    "group": "Nifty Midcap 150",
+    "rsi": 34.9,
+    "ret_1y_pct": 17.2,
+    "mcap_cr": 64060,
+    "close": 155.09,
+    "volume": 32315287,
+    "plan_qty": 83,
+    "plan_cost": 12872.47,
+    "status": "pending"
+   }
+  ],
+  "funnel": {
+   "universe": 2430,
+   "data": 2430,
+   "rsi": 285,
+   "volume": 13,
+   "circuit": 12,
+   "return": 1,
+   "mcap": 1,
+   "final": 1
+  },
+  "scan_no": 2,
+  "live_prices": true,
+  "last_scan_at": "2026-12-15T09:51:28+05:30"
  },
  "list_history": [
   {
@@ -1619,28 +1650,28 @@
   "buy_done": "2026-12-15",
   "eod_done": "2026-12-14",
   "rescan_needed": null,
-  "last_scan_at": "2026-12-14T11:11:42+05:30",
+  "last_scan_at": "2026-12-15T09:51:28+05:30",
   "holiday": "2026-11-24"
  },
  "summary": {
-  "total_actual_pl": 1652.66,
-  "unrealized_pl_approx": -1494.83,
-  "closed_trades": 5,
-  "wins": 4,
+  "total_actual_pl": 2587.9,
+  "unrealized_pl_approx": -2604.37,
+  "closed_trades": 6,
+  "wins": 5,
   "losses": 1,
-  "win_rate_pct": 80.0,
-  "open_positions": 10,
+  "win_rate_pct": 83.3,
+  "open_positions": 9,
   "max_positions": 10,
-  "invested_open": 113142.67,
-  "cash": 388375.79,
-  "portfolio_value": 500023.63,
+  "invested_open": 100889.77,
+  "cash": 401578.46,
+  "portfolio_value": 499863.86,
   "start_capital": 500000,
-  "next_amount": 12155.06,
-  "total_tax_paid": 859.01,
-  "total_charges_paid": 201.31,
+  "next_amount": 12762.81,
+  "total_tax_paid": 1104.63,
+  "total_charges_paid": 245.74,
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-15T09:36:16+05:30",
+ "updated_at": "2026-12-15T09:51:28+05:30",
  "tg_offset": 912526885
 }
