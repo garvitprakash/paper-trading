@@ -313,58 +313,66 @@
   }
  ],
  "today_list": {
-  "date": "2026-12-14",
-  "created_at": "2026-12-14T10:14:18+05:30",
-  "scanned": 2430,
+  "date": "2026-12-15",
+  "created_at": "2026-12-15T07:10:16+05:30",
+  "scanned": 0,
   "mcap_unknown": [],
-  "items": [
-   {
-    "symbol": "TFCILTD",
-    "ticker": "TFCILTD.NS",
-    "name": "Tourism Finance Corporation of India Limited",
-    "group": "Index ke bahar",
-    "rsi": 31.7,
-    "ret_1y_pct": 136.3,
-    "mcap_cr": 7266,
-    "close": 156.82,
-    "volume": 13045739,
-    "plan_qty": 78,
-    "plan_cost": 12231.96,
-    "status": "bought",
-    "sel_order": 1,
-    "selected_at": "2026-12-14T11:35:04+05:30",
-    "pre_open": false
-   },
-   {
-    "symbol": "KARURVYSYA",
-    "ticker": "KARURVYSYA.NS",
-    "name": "Karur Vysya Bank Limited",
-    "group": "Nifty Smallcap 100",
-    "rsi": 34.8,
-    "ret_1y_pct": 30.2,
-    "mcap_cr": 30875,
-    "close": 319.9,
-    "volume": 16901680,
-    "plan_qty": 38,
-    "plan_cost": 12156.2,
-    "status": "pending"
-   }
-  ],
-  "funnel": {
-   "universe": 2430,
-   "data": 2430,
-   "rsi": 254,
-   "volume": 16,
-   "circuit": 16,
-   "return": 2,
-   "mcap": 2,
-   "final": 2
-  },
-  "scan_no": 2,
-  "live_prices": true,
-  "last_scan_at": "2026-12-14T11:11:42+05:30"
+  "items": [],
+  "skipped": "full"
  },
  "list_history": [
+  {
+   "date": "2026-12-14",
+   "created_at": "2026-12-14T10:14:18+05:30",
+   "scanned": 2430,
+   "mcap_unknown": [],
+   "items": [
+    {
+     "symbol": "TFCILTD",
+     "ticker": "TFCILTD.NS",
+     "name": "Tourism Finance Corporation of India Limited",
+     "group": "Index ke bahar",
+     "rsi": 31.7,
+     "ret_1y_pct": 136.3,
+     "mcap_cr": 7266,
+     "close": 156.82,
+     "volume": 13045739,
+     "plan_qty": 78,
+     "plan_cost": 12231.96,
+     "status": "bought",
+     "sel_order": 1,
+     "selected_at": "2026-12-14T11:35:04+05:30",
+     "pre_open": false
+    },
+    {
+     "symbol": "KARURVYSYA",
+     "ticker": "KARURVYSYA.NS",
+     "name": "Karur Vysya Bank Limited",
+     "group": "Nifty Smallcap 100",
+     "rsi": 34.8,
+     "ret_1y_pct": 30.2,
+     "mcap_cr": 30875,
+     "close": 319.9,
+     "volume": 16901680,
+     "plan_qty": 38,
+     "plan_cost": 12156.2,
+     "status": "pending"
+    }
+   ],
+   "funnel": {
+    "universe": 2430,
+    "data": 2430,
+    "rsi": 254,
+    "volume": 16,
+    "circuit": 16,
+    "return": 2,
+    "mcap": 2,
+    "final": 2
+   },
+   "scan_no": 2,
+   "live_prices": true,
+   "last_scan_at": "2026-12-14T11:11:42+05:30"
+  },
   {
    "date": "2026-12-11",
    "created_at": "2026-12-11T15:09:27+05:30",
@@ -1337,26 +1345,6 @@
    "scan_no": 1,
    "live_prices": false,
    "last_scan_at": "2026-11-03T14:59:22+05:30"
-  },
-  {
-   "date": "2026-11-02",
-   "created_at": "2026-11-02T07:42:33+05:30",
-   "scanned": 2360,
-   "mcap_unknown": [],
-   "items": [],
-   "funnel": {
-    "universe": 2360,
-    "data": 2360,
-    "rsi": 365,
-    "volume": 10,
-    "circuit": 10,
-    "return": 0,
-    "mcap": 0,
-    "final": 0
-   },
-   "scan_no": 1,
-   "live_prices": false,
-   "last_scan_at": "2026-11-02T14:51:57+05:30"
   }
  ],
  "snapshots": [
@@ -1626,7 +1614,7 @@
   }
  ],
  "daily": {
-  "scan_done": "2026-12-14",
+  "scan_done": "2026-12-15",
   "sel_counter": 1,
   "buy_done": "2026-12-14",
   "eod_done": "2026-12-14",
@@ -1653,6 +1641,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-15T06:57:12+05:30",
+ "updated_at": "2026-12-15T07:10:16+05:30",
  "tg_offset": 912526885
 }
