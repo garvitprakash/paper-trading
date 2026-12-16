@@ -20,8 +20,8 @@
    "buy_charges": 11.93,
    "target": 181.42,
    "stop": 140.19,
-   "last_price": 149.0,
-   "last_checked": "2026-12-16T10:30:00+05:30"
+   "last_price": 149.08,
+   "last_checked": "2026-12-16T10:40:00+05:30"
   },
   {
    "symbol": "MANAPPURAM",
@@ -39,8 +39,8 @@
    "buy_charges": 12.69,
    "target": 309.65,
    "stop": 239.28,
-   "last_price": 254.2,
-   "last_checked": "2026-12-16T10:30:00+05:30"
+   "last_price": 254.35,
+   "last_checked": "2026-12-16T10:40:00+05:30"
   },
   {
    "symbol": "PAISALO",
@@ -58,8 +58,8 @@
    "buy_charges": 12.47,
    "target": 80.32,
    "stop": 62.07,
-   "last_price": 74.16,
-   "last_checked": "2026-12-16T10:30:00+05:30"
+   "last_price": 74.35,
+   "last_checked": "2026-12-16T10:40:00+05:30"
   },
   {
    "symbol": "NATIONALUM",
@@ -78,7 +78,7 @@
    "target": 317.13,
    "stop": 245.06,
    "last_price": 298.25,
-   "last_checked": "2026-12-16T10:30:00+05:30"
+   "last_checked": "2026-12-16T10:40:00+05:30"
   },
   {
    "symbol": "IDEA",
@@ -96,8 +96,8 @@
    "buy_charges": 12.46,
    "target": 12.74,
    "stop": 9.84,
-   "last_price": 11.27,
-   "last_checked": "2026-12-16T10:30:00+05:30"
+   "last_price": 11.32,
+   "last_checked": "2026-12-16T10:40:00+05:30"
   },
   {
    "symbol": "FCL",
@@ -115,8 +115,8 @@
    "buy_charges": 13.75,
    "target": 52.26,
    "stop": 40.38,
-   "last_price": 45.46,
-   "last_checked": "2026-12-16T10:30:00+05:30"
+   "last_price": 45.58,
+   "last_checked": "2026-12-16T10:40:00+05:30"
   },
   {
    "symbol": "ADANIGREEN",
@@ -134,8 +134,8 @@
    "buy_charges": 14.7,
    "target": 1363.12,
    "stop": 1053.32,
-   "last_price": 1140.5,
-   "last_checked": "2026-12-16T10:30:00+05:30"
+   "last_price": 1137.5,
+   "last_checked": "2026-12-16T10:40:00+05:30"
   },
   {
    "symbol": "ADANIENSOL",
@@ -153,8 +153,8 @@
    "buy_charges": 15.25,
    "target": 1413.94,
    "stop": 1092.59,
-   "last_price": 1330.9,
-   "last_checked": "2026-12-16T10:30:00+05:30"
+   "last_price": 1331.2,
+   "last_checked": "2026-12-16T10:40:00+05:30"
   },
   {
    "symbol": "IFCI",
@@ -172,8 +172,8 @@
    "buy_charges": 13.77,
    "target": 61.69,
    "stop": 47.67,
-   "last_price": 52.23,
-   "last_checked": "2026-12-16T10:30:00+05:30"
+   "last_price": 52.28,
+   "last_checked": "2026-12-16T10:40:00+05:30"
   },
   {
    "symbol": "SAIL",
@@ -191,8 +191,8 @@
    "buy_charges": 15.24,
    "target": 170.27,
    "stop": 131.57,
-   "last_price": 156.33,
-   "last_checked": "2026-12-16T10:30:00+05:30"
+   "last_price": 156.34,
+   "last_checked": "2026-12-16T10:40:00+05:30"
   }
  ],
  "trades": [
@@ -1673,7 +1673,7 @@
  },
  "summary": {
   "total_actual_pl": 2587.9,
-  "unrealized_pl_approx": -3459.32,
+  "unrealized_pl_approx": -3362.57,
   "closed_trades": 6,
   "wins": 5,
   "losses": 1,
@@ -1682,7 +1682,7 @@
   "max_positions": 10,
   "invested_open": 113737.34,
   "cash": 388715.65,
-  "portfolio_value": 498993.67,
+  "portfolio_value": 499090.42,
   "start_capital": 500000,
   "next_amount": 12762.81,
   "total_tax_paid": 1104.63,
@@ -1690,6 +1690,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-16T10:30:13+05:30",
+ "updated_at": "2026-12-16T10:43:25+05:30",
  "tg_offset": 912526886
 }
