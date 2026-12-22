@@ -1,7 +1,7 @@
 {
  "version": 1,
  "start_capital": 500000,
- "cash": 408289.3,
+ "cash": 395460.78,
  "next_amount": 12762.81,
  "positions": [
   {
@@ -154,6 +154,25 @@
    "target": 170.27,
    "stop": 131.57,
    "last_price": 152.83,
+   "last_checked": "2026-12-22T14:25:00+05:30"
+  },
+  {
+   "symbol": "TFCILTD",
+   "ticker": "TFCILTD.NS",
+   "name": "Tourism Finance Corporation of India Limited",
+   "group": "Index ke bahar",
+   "mcap_cr": 7284,
+   "rsi": 34.2,
+   "ret_1y_pct": 143.5,
+   "buy_date": "2026-12-22",
+   "buy_time": "2026-12-22T14:25:00+05:30",
+   "buy_price": 156.26,
+   "qty": 82,
+   "invested": 12813.32,
+   "buy_charges": 15.2,
+   "target": 171.89,
+   "stop": 132.82,
+   "last_price": 156.26,
    "last_checked": "2026-12-22T14:25:00+05:30"
   }
  ],
@@ -403,7 +422,10 @@
     "volume": 16200512,
     "plan_qty": 82,
     "plan_cost": 12900.24,
-    "status": "pending"
+    "status": "bought",
+    "sel_order": 3,
+    "selected_at": "2026-12-22T14:28:31+05:30",
+    "pre_open": false
    }
   ],
   "funnel": {
@@ -1532,7 +1554,7 @@
  ],
  "daily": {
   "scan_done": "2026-12-22",
-  "sel_counter": 2,
+  "sel_counter": 3,
   "buy_done": "2026-12-22",
   "eod_done": "2026-12-21",
   "rescan_needed": null,
@@ -1546,11 +1568,11 @@
   "wins": 5,
   "losses": 3,
   "win_rate_pct": 62.5,
-  "open_positions": 8,
+  "open_positions": 9,
   "max_positions": 10,
-  "invested_open": 90648.34,
-  "cash": 408289.3,
-  "portfolio_value": 494637.56,
+  "invested_open": 103461.66,
+  "cash": 395460.78,
+  "portfolio_value": 494622.36,
   "start_capital": 500000,
   "next_amount": 12762.81,
   "total_tax_paid": 1104.63,
@@ -1558,6 +1580,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-22T14:28:10+05:30",
- "tg_offset": 912526886
+ "updated_at": "2026-12-22T14:28:31+05:30",
+ "tg_offset": 912526887
 }
