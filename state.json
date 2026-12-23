@@ -363,8 +363,8 @@
   }
  ],
  "today_list": {
-  "date": "2026-12-22",
-  "created_at": "2026-12-22T14:43:15+05:30",
+  "date": "2026-12-23",
+  "created_at": "2026-12-23T07:42:38+05:30",
   "scanned": 2459,
   "mcap_unknown": [],
   "items": [
@@ -373,13 +373,13 @@
     "ticker": "ADANIENT.NS",
     "name": "Adani Enterprises Limited",
     "group": "Nifty 50",
-    "rsi": 18.3,
-    "ret_1y_pct": 0.5,
-    "mcap_cr": 307823,
-    "close": 2274.0,
+    "rsi": 16.6,
+    "ret_1y_pct": 1.2,
+    "mcap_cr": 307065,
+    "close": 2265.8,
     "volume": 77923503,
     "plan_qty": 6,
-    "plan_cost": 13644.0,
+    "plan_cost": 13594.8,
     "status": "pending"
    },
    {
@@ -387,59 +387,122 @@
     "ticker": "SOUTHBANK.NS",
     "name": "The South Indian Bank Limited",
     "group": "Index ke bahar",
-    "rsi": 25.9,
-    "ret_1y_pct": 20.4,
-    "mcap_cr": 12575,
-    "close": 47.95,
+    "rsi": 31.6,
+    "ret_1y_pct": 27.3,
+    "mcap_cr": 12522,
+    "close": 50.94,
     "volume": 25677057,
-    "plan_qty": 267,
-    "plan_cost": 12802.65,
+    "plan_qty": 251,
+    "plan_cost": 12785.94,
     "status": "pending"
    },
    {
-    "symbol": "MAHABANK",
-    "ticker": "MAHABANK.NS",
-    "name": "Bank of Maharashtra",
-    "group": "Nifty Midcap 150",
-    "rsi": 33.9,
-    "ret_1y_pct": 47.4,
-    "mcap_cr": 65386,
-    "close": 84.95,
-    "volume": 60031154,
-    "plan_qty": 151,
-    "plan_cost": 12827.45,
-    "status": "pending"
-   },
-   {
-    "symbol": "CGCL",
-    "ticker": "CGCL.NS",
-    "name": "Capri Global Capital Limited",
-    "group": "Nifty Smallcap 100",
-    "rsi": 34.3,
-    "ret_1y_pct": 15.9,
-    "mcap_cr": 23114,
-    "close": 205.6,
-    "volume": 18179167,
-    "plan_qty": 63,
-    "plan_cost": 12952.8,
+    "symbol": "IBULLSLTD",
+    "ticker": "IBULLSLTD.NS",
+    "name": "Indiabulls Limited",
+    "group": "Index ke bahar",
+    "rsi": 33.5,
+    "ret_1y_pct": 55.9,
+    "mcap_cr": 6046,
+    "close": 26.46,
+    "volume": 6840050,
+    "plan_qty": 483,
+    "plan_cost": 12780.18,
     "status": "pending"
    }
   ],
   "funnel": {
    "universe": 2459,
-   "data": 2458,
-   "rsi": 626,
-   "volume": 30,
-   "circuit": 30,
-   "return": 4,
-   "mcap": 4,
-   "final": 4
+   "data": 2459,
+   "rsi": 499,
+   "volume": 23,
+   "circuit": 23,
+   "return": 3,
+   "mcap": 3,
+   "final": 3
   },
-  "scan_no": 6,
-  "live_prices": true,
-  "last_scan_at": "2026-12-22T14:43:15+05:30"
+  "scan_no": 1,
+  "live_prices": false,
+  "last_scan_at": "2026-12-23T07:42:38+05:30"
  },
  "list_history": [
+  {
+   "date": "2026-12-22",
+   "created_at": "2026-12-22T14:43:15+05:30",
+   "scanned": 2459,
+   "mcap_unknown": [],
+   "items": [
+    {
+     "symbol": "ADANIENT",
+     "ticker": "ADANIENT.NS",
+     "name": "Adani Enterprises Limited",
+     "group": "Nifty 50",
+     "rsi": 18.3,
+     "ret_1y_pct": 0.5,
+     "mcap_cr": 307823,
+     "close": 2274.0,
+     "volume": 77923503,
+     "plan_qty": 6,
+     "plan_cost": 13644.0,
+     "status": "pending"
+    },
+    {
+     "symbol": "SOUTHBANK",
+     "ticker": "SOUTHBANK.NS",
+     "name": "The South Indian Bank Limited",
+     "group": "Index ke bahar",
+     "rsi": 25.9,
+     "ret_1y_pct": 20.4,
+     "mcap_cr": 12575,
+     "close": 47.95,
+     "volume": 25677057,
+     "plan_qty": 267,
+     "plan_cost": 12802.65,
+     "status": "pending"
+    },
+    {
+     "symbol": "MAHABANK",
+     "ticker": "MAHABANK.NS",
+     "name": "Bank of Maharashtra",
+     "group": "Nifty Midcap 150",
+     "rsi": 33.9,
+     "ret_1y_pct": 47.4,
+     "mcap_cr": 65386,
+     "close": 84.95,
+     "volume": 60031154,
+     "plan_qty": 151,
+     "plan_cost": 12827.45,
+     "status": "pending"
+    },
+    {
+     "symbol": "CGCL",
+     "ticker": "CGCL.NS",
+     "name": "Capri Global Capital Limited",
+     "group": "Nifty Smallcap 100",
+     "rsi": 34.3,
+     "ret_1y_pct": 15.9,
+     "mcap_cr": 23114,
+     "close": 205.6,
+     "volume": 18179167,
+     "plan_qty": 63,
+     "plan_cost": 12952.8,
+     "status": "pending"
+    }
+   ],
+   "funnel": {
+    "universe": 2459,
+    "data": 2458,
+    "rsi": 626,
+    "volume": 30,
+    "circuit": 30,
+    "return": 4,
+    "mcap": 4,
+    "final": 4
+   },
+   "scan_no": 6,
+   "live_prices": true,
+   "last_scan_at": "2026-12-22T14:43:15+05:30"
+  },
   {
    "date": "2026-12-21",
    "created_at": "2026-12-21T07:40:37+05:30",
@@ -1177,70 +1240,6 @@
    "scan_no": 4,
    "live_prices": true,
    "last_scan_at": "2026-11-11T14:48:03+05:30"
-  },
-  {
-   "date": "2026-11-10",
-   "created_at": "2026-11-10T07:42:30+05:30",
-   "scanned": 2393,
-   "mcap_unknown": [],
-   "items": [
-    {
-     "symbol": "RAIN",
-     "ticker": "RAIN.NS",
-     "name": "Rain Industries Limited",
-     "group": "Index ke bahar",
-     "rsi": 29.3,
-     "ret_1y_pct": 22.8,
-     "mcap_cr": 5450,
-     "close": 162.03,
-     "volume": 12096741,
-     "plan_qty": 62,
-     "plan_cost": 10045.86,
-     "status": "selected",
-     "sel_order": 1,
-     "selected_at": "2026-11-10T08:18:39+05:30",
-     "pre_open": true
-    },
-    {
-     "symbol": "EQUITASBNK",
-     "ticker": "EQUITASBNK.NS",
-     "name": "Equitas Small Finance Bank Limited",
-     "group": "Index ke bahar",
-     "rsi": 34.0,
-     "ret_1y_pct": -7.4,
-     "mcap_cr": 6419,
-     "close": 56.1,
-     "volume": 10122895,
-     "plan_qty": 179,
-     "plan_cost": 10041.9,
-     "status": "pending"
-    },
-    {
-     "symbol": "FILATFASH",
-     "ticker": "FILATFASH.NS",
-     "name": "Filatex Fashions Limited",
-     "group": "Index ke bahar",
-     "rsi": 34.9,
-     "ret_1y_pct": -63.0,
-     "mcap_cr": 142,
-     "close": 0.17,
-     "volume": 12333679,
-     "plan_qty": 58824,
-     "plan_cost": 10000.08,
-     "status": "pending"
-    }
-   ],
-   "funnel": {
-    "universe": 2393,
-    "data": 2393,
-    "rsi": 109,
-    "volume": 4,
-    "circuit": 3,
-    "final": 3
-   },
-   "scan_no": 1,
-   "live_prices": false,
-   "last_scan_at": "2026-11-10T10:11:28+05:30"
   }
  ],
  "snapshots": [
@@ -1558,12 +1557,12 @@
   }
  ],
  "daily": {
-  "scan_done": "2026-12-22",
-  "sel_counter": 3,
+  "scan_done": "2026-12-23",
+  "sel_counter": 0,
   "buy_done": "2026-12-22",
   "eod_done": "2026-12-22",
   "rescan_needed": null,
-  "last_scan_at": "2026-12-22T14:43:15+05:30",
+  "last_scan_at": "2026-12-23T07:42:38+05:30",
   "holiday": "2026-11-24"
  },
  "summary": {
@@ -1585,6 +1584,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-22T16:16:20+05:30",
+ "updated_at": "2026-12-23T07:42:38+05:30",
  "tg_offset": 912526888
 }
