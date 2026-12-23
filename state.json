@@ -408,7 +408,10 @@
     "volume": 6840050,
     "plan_qty": 483,
     "plan_cost": 12780.18,
-    "status": "pending"
+    "status": "selected",
+    "sel_order": 1,
+    "selected_at": "2026-12-23T07:43:10+05:30",
+    "pre_open": true
    }
   ],
   "funnel": {
@@ -1558,7 +1561,7 @@
  ],
  "daily": {
   "scan_done": "2026-12-23",
-  "sel_counter": 0,
+  "sel_counter": 1,
   "buy_done": "2026-12-22",
   "eod_done": "2026-12-22",
   "rescan_needed": null,
@@ -1584,6 +1587,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-23T07:42:38+05:30",
- "tg_offset": 912526888
+ "updated_at": "2026-12-23T07:43:10+05:30",
+ "tg_offset": 912526889
 }
