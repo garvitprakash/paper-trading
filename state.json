@@ -1518,11 +1518,11 @@
  "daily": {
   "scan_done": "2026-12-25",
   "sel_counter": 1,
-  "buy_done": "2026-12-24",
+  "buy_done": "2026-12-25",
   "eod_done": "2026-12-24",
   "rescan_needed": null,
   "last_scan_at": "2026-12-23T07:42:38+05:30",
-  "holiday": "2026-11-24"
+  "holiday": "2026-12-25"
  },
  "summary": {
   "total_actual_pl": -954.84,
@@ -1543,6 +1543,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-25T10:05:37+05:30",
+ "updated_at": "2026-12-25T10:18:49+05:30",
  "tg_offset": 912526889
 }
