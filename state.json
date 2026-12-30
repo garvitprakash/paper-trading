@@ -1,7 +1,7 @@
 {
  "version": 1,
  "start_capital": 500000,
- "cash": 417819.96,
+ "cash": 404773.9,
  "next_amount": 12762.81,
  "positions": [
   {
@@ -117,6 +117,25 @@
    "stop": 10.62,
    "last_price": 12.0,
    "last_checked": "2026-12-30T15:00:00+05:30"
+  },
+  {
+   "symbol": "CUPID",
+   "ticker": "CUPID.NS",
+   "name": "Cupid Limited",
+   "group": "Nifty Smallcap 100",
+   "mcap_cr": 39762,
+   "rsi": 25.8,
+   "ret_1y_pct": 190.5,
+   "buy_date": "2026-12-30",
+   "buy_time": "2026-12-30T15:05:00+05:30",
+   "buy_price": 296.15,
+   "qty": 44,
+   "invested": 13030.6,
+   "buy_charges": 15.46,
+   "target": 325.76,
+   "stop": 251.73,
+   "last_price": 296.15,
+   "last_checked": "2026-12-30T15:05:00+05:30"
   }
  ],
  "trades": [
@@ -438,7 +457,10 @@
     "volume": 34779784,
     "plan_qty": 44,
     "plan_cost": 12975.6,
-    "status": "pending"
+    "status": "bought",
+    "sel_order": 3,
+    "selected_at": "2026-12-30T15:05:43+05:30",
+    "pre_open": false
    },
    {
     "symbol": "SOUTHBANK",
@@ -1623,7 +1645,7 @@
  ],
  "daily": {
   "scan_done": "2026-12-30",
-  "sel_counter": 2,
+  "sel_counter": 3,
   "buy_done": "2026-12-30",
   "eod_done": "2026-12-29",
   "rescan_needed": null,
@@ -1637,11 +1659,11 @@
   "wins": 5,
   "losses": 8,
   "win_rate_pct": 38.5,
-  "open_positions": 6,
+  "open_positions": 7,
   "max_positions": 10,
-  "invested_open": 72425.93,
-  "cash": 417819.96,
-  "portfolio_value": 485844.67,
+  "invested_open": 85456.53,
+  "cash": 404773.9,
+  "portfolio_value": 485829.21,
   "start_capital": 500000,
   "next_amount": 12762.81,
   "total_tax_paid": 1104.63,
@@ -1649,6 +1671,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-30T15:05:24+05:30",
- "tg_offset": 912526893
+ "updated_at": "2026-12-30T15:05:44+05:30",
+ "tg_offset": 912526894
 }
