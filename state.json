@@ -20,8 +20,8 @@
    "buy_charges": 11.93,
    "target": 181.42,
    "stop": 140.19,
-   "last_price": 142.05,
-   "last_checked": "2026-12-30T10:45:00+05:30"
+   "last_price": 141.65,
+   "last_checked": "2026-12-30T11:00:00+05:30"
   },
   {
    "symbol": "PAISALO",
@@ -39,8 +39,8 @@
    "buy_charges": 12.47,
    "target": 80.32,
    "stop": 62.07,
-   "last_price": 70.03,
-   "last_checked": "2026-12-30T10:45:00+05:30"
+   "last_price": 70.0,
+   "last_checked": "2026-12-30T11:00:00+05:30"
   },
   {
    "symbol": "NATIONALUM",
@@ -58,8 +58,8 @@
    "buy_charges": 12.65,
    "target": 317.13,
    "stop": 245.06,
-   "last_price": 282.6,
-   "last_checked": "2026-12-30T10:45:00+05:30"
+   "last_price": 281.55,
+   "last_checked": "2026-12-30T11:00:00+05:30"
   },
   {
    "symbol": "IDEA",
@@ -77,8 +77,8 @@
    "buy_charges": 12.46,
    "target": 12.74,
    "stop": 9.84,
-   "last_price": 10.37,
-   "last_checked": "2026-12-30T10:45:00+05:30"
+   "last_price": 10.33,
+   "last_checked": "2026-12-30T11:00:00+05:30"
   },
   {
    "symbol": "FCL",
@@ -96,8 +96,8 @@
    "buy_charges": 13.75,
    "target": 52.26,
    "stop": 40.38,
-   "last_price": 41.76,
-   "last_checked": "2026-12-30T10:45:00+05:30"
+   "last_price": 41.6,
+   "last_checked": "2026-12-30T11:00:00+05:30"
   },
   {
    "symbol": "ADANIENSOL",
@@ -115,8 +115,8 @@
    "buy_charges": 15.25,
    "target": 1413.94,
    "stop": 1092.59,
-   "last_price": 1245.6,
-   "last_checked": "2026-12-30T10:45:00+05:30"
+   "last_price": 1240.0,
+   "last_checked": "2026-12-30T11:00:00+05:30"
   },
   {
    "symbol": "SAIL",
@@ -134,8 +134,8 @@
    "buy_charges": 15.24,
    "target": 170.27,
    "stop": 131.57,
-   "last_price": 146.05,
-   "last_checked": "2026-12-30T10:45:00+05:30"
+   "last_price": 145.32,
+   "last_checked": "2026-12-30T11:00:00+05:30"
   },
   {
    "symbol": "IBULLSLTD",
@@ -153,8 +153,8 @@
    "buy_charges": 15.16,
    "target": 29.04,
    "stop": 22.44,
-   "last_price": 25.48,
-   "last_checked": "2026-12-30T10:45:00+05:30"
+   "last_price": 25.54,
+   "last_checked": "2026-12-30T11:00:00+05:30"
   },
   {
    "symbol": "PCJEWELLER",
@@ -172,8 +172,8 @@
    "buy_charges": 15.14,
    "target": 13.74,
    "stop": 10.62,
-   "last_price": 12.58,
-   "last_checked": "2026-12-30T10:45:00+05:30"
+   "last_price": 12.63,
+   "last_checked": "2026-12-30T11:00:00+05:30"
   }
  ],
  "trades": [
@@ -1564,7 +1564,7 @@
  },
  "summary": {
   "total_actual_pl": -4720.81,
-  "unrealized_pl_approx": -6014.33,
+  "unrealized_pl_approx": -6193.67,
   "closed_trades": 10,
   "wins": 5,
   "losses": 5,
@@ -1573,7 +1573,7 @@
   "max_positions": 10,
   "invested_open": 104582.16,
   "cash": 390572.98,
-  "portfolio_value": 489140.81,
+  "portfolio_value": 488961.47,
   "start_capital": 500000,
   "next_amount": 12762.81,
   "total_tax_paid": 1104.63,
@@ -1581,6 +1581,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-30T10:50:10+05:30",
+ "updated_at": "2026-12-30T11:03:25+05:30",
  "tg_offset": 912526890
 }
