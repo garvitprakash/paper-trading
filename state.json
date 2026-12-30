@@ -1,7 +1,7 @@
 {
  "version": 1,
  "start_capital": 500000,
- "cash": 391942.7,
+ "cash": 378986.89,
  "next_amount": 12762.81,
  "positions": [
   {
@@ -154,6 +154,25 @@
    "target": 704.88,
    "stop": 544.68,
    "last_price": 640.8,
+   "last_checked": "2026-12-30T15:05:00+05:30"
+  },
+  {
+   "symbol": "ADANIPOWER",
+   "ticker": "ADANIPOWER.NS",
+   "name": "Adani Power Limited",
+   "group": "Nifty Next 50",
+   "mcap_cr": 351329,
+   "rsi": 33.3,
+   "ret_1y_pct": 25.9,
+   "buy_date": "2026-12-30",
+   "buy_time": "2026-12-30T15:05:00+05:30",
+   "buy_price": 182.26,
+   "qty": 71,
+   "invested": 12940.46,
+   "buy_charges": 15.35,
+   "target": 200.49,
+   "stop": 154.92,
+   "last_price": 182.26,
    "last_checked": "2026-12-30T15:05:00+05:30"
   }
  ],
@@ -524,7 +543,10 @@
     "volume": 16219062,
     "plan_qty": 71,
     "plan_cost": 12914.9,
-    "status": "pending"
+    "status": "bought",
+    "sel_order": 5,
+    "selected_at": "2026-12-30T15:06:38+05:30",
+    "pre_open": false
    },
    {
     "symbol": "KARURVYSYA",
@@ -1667,7 +1689,7 @@
  ],
  "daily": {
   "scan_done": "2026-12-30",
-  "sel_counter": 4,
+  "sel_counter": 5,
   "buy_done": "2026-12-30",
   "eod_done": "2026-12-29",
   "rescan_needed": null,
@@ -1681,11 +1703,11 @@
   "wins": 5,
   "losses": 8,
   "win_rate_pct": 38.5,
-  "open_positions": 8,
+  "open_positions": 9,
   "max_positions": 10,
-  "invested_open": 98272.53,
-  "cash": 391942.7,
-  "portfolio_value": 485814.01,
+  "invested_open": 111212.99,
+  "cash": 378986.89,
+  "portfolio_value": 485798.66,
   "start_capital": 500000,
   "next_amount": 12762.81,
   "total_tax_paid": 1104.63,
@@ -1693,6 +1715,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-30T15:06:10+05:30",
- "tg_offset": 912526895
+ "updated_at": "2026-12-30T15:06:39+05:30",
+ "tg_offset": 912526896
 }
