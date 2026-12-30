@@ -1,7 +1,7 @@
 {
  "version": 1,
  "start_capital": 500000,
- "cash": 382668.02,
+ "cash": 393532.04,
  "next_amount": 12762.81,
  "positions": [
   {
@@ -20,8 +20,8 @@
    "buy_charges": 11.93,
    "target": 181.42,
    "stop": 140.19,
-   "last_price": 143.1,
-   "last_checked": "2026-12-30T09:50:00+05:30"
+   "last_price": 142.81,
+   "last_checked": "2026-12-30T10:00:00+05:30"
   },
   {
    "symbol": "PAISALO",
@@ -39,8 +39,8 @@
    "buy_charges": 12.47,
    "target": 80.32,
    "stop": 62.07,
-   "last_price": 71.91,
-   "last_checked": "2026-12-30T09:50:00+05:30"
+   "last_price": 70.5,
+   "last_checked": "2026-12-30T10:05:00+05:30"
   },
   {
    "symbol": "NATIONALUM",
@@ -58,8 +58,8 @@
    "buy_charges": 12.65,
    "target": 317.13,
    "stop": 245.06,
-   "last_price": 286.4,
-   "last_checked": "2026-12-30T09:50:00+05:30"
+   "last_price": 285.85,
+   "last_checked": "2026-12-30T10:05:00+05:30"
   },
   {
    "symbol": "IDEA",
@@ -77,8 +77,8 @@
    "buy_charges": 12.46,
    "target": 12.74,
    "stop": 9.84,
-   "last_price": 10.51,
-   "last_checked": "2026-12-30T09:50:00+05:30"
+   "last_price": 10.45,
+   "last_checked": "2026-12-30T10:05:00+05:30"
   },
   {
    "symbol": "FCL",
@@ -96,8 +96,8 @@
    "buy_charges": 13.75,
    "target": 52.26,
    "stop": 40.38,
-   "last_price": 42.28,
-   "last_checked": "2026-12-30T09:50:00+05:30"
+   "last_price": 41.88,
+   "last_checked": "2026-12-30T10:05:00+05:30"
   },
   {
    "symbol": "ADANIENSOL",
@@ -115,8 +115,8 @@
    "buy_charges": 15.25,
    "target": 1413.94,
    "stop": 1092.59,
-   "last_price": 1257.7,
-   "last_checked": "2026-12-30T09:50:00+05:30"
+   "last_price": 1255.1,
+   "last_checked": "2026-12-30T10:05:00+05:30"
   },
   {
    "symbol": "IFCI",
@@ -134,8 +134,8 @@
    "buy_charges": 13.77,
    "target": 61.69,
    "stop": 47.67,
-   "last_price": 48.46,
-   "last_checked": "2026-12-30T09:50:00+05:30"
+   "last_price": 48.21,
+   "last_checked": "2026-12-30T10:05:00+05:30"
   },
   {
    "symbol": "SAIL",
@@ -153,27 +153,8 @@
    "buy_charges": 15.24,
    "target": 170.27,
    "stop": 131.57,
-   "last_price": 148.52,
-   "last_checked": "2026-12-30T09:50:00+05:30"
-  },
-  {
-   "symbol": "TFCILTD",
-   "ticker": "TFCILTD.NS",
-   "name": "Tourism Finance Corporation of India Limited",
-   "group": "Index ke bahar",
-   "mcap_cr": 7284,
-   "rsi": 34.2,
-   "ret_1y_pct": 143.5,
-   "buy_date": "2026-12-22",
-   "buy_time": "2026-12-22T14:25:00+05:30",
-   "buy_price": 156.26,
-   "qty": 82,
-   "invested": 12813.32,
-   "buy_charges": 15.2,
-   "target": 171.89,
-   "stop": 132.82,
-   "last_price": 151.34,
-   "last_checked": "2026-12-30T09:50:00+05:30"
+   "last_price": 148.1,
+   "last_checked": "2026-12-30T10:05:00+05:30"
   },
   {
    "symbol": "IBULLSLTD",
@@ -191,8 +172,8 @@
    "buy_charges": 15.16,
    "target": 29.04,
    "stop": 22.44,
-   "last_price": 26.2,
-   "last_checked": "2026-12-30T09:50:00+05:30"
+   "last_price": 26.05,
+   "last_checked": "2026-12-30T10:05:00+05:30"
   }
  ],
  "trades": [
@@ -379,15 +360,93 @@
    "profit_loss": -1900.34,
    "profit_pct": -15.32,
    "reason": "stoploss"
+  },
+  {
+   "symbol": "TFCILTD",
+   "name": "Tourism Finance Corporation of India Limited",
+   "group": "Index ke bahar",
+   "mcap_cr": 7284,
+   "buy_date": "2026-12-22",
+   "qty": 82,
+   "buy_price": 156.26,
+   "buy_amount": 12813.32,
+   "buy_charges": 15.2,
+   "total_cost": 12828.52,
+   "sell_date": "2026-12-30",
+   "sell_time": "2026-12-30T10:00:00+05:30",
+   "sell_price": 132.82,
+   "sell_amount": 10891.24,
+   "sell_charges": 27.22,
+   "days_held": 8,
+   "tax": 0.0,
+   "net_cash": 10864.02,
+   "profit_loss": -1964.5,
+   "profit_pct": -15.31,
+   "reason": "stoploss"
   }
  ],
  "today_list": {
   "date": "2026-12-30",
-  "created_at": "2026-12-30T07:40:31+05:30",
-  "scanned": 0,
+  "created_at": "2026-12-30T10:08:32+05:30",
+  "scanned": 2475,
   "mcap_unknown": [],
-  "items": [],
-  "skipped": "full"
+  "items": [
+   {
+    "symbol": "LOTUSDEV",
+    "ticker": "LOTUSDEV.NS",
+    "name": "Sri Lotus Developers and Realty Limited",
+    "group": "Index ke bahar",
+    "rsi": 27.6,
+    "ret_1y_pct": 19.1,
+    "mcap_cr": 9299,
+    "close": 191.02,
+    "volume": 5709644,
+    "plan_qty": 67,
+    "plan_cost": 12798.34,
+    "status": "pending"
+   },
+   {
+    "symbol": "PCJEWELLER",
+    "ticker": "PCJEWELLER.NS",
+    "name": "PC Jeweller Limited",
+    "group": "Index ke bahar",
+    "rsi": 32.7,
+    "ret_1y_pct": 37.8,
+    "mcap_cr": 12838,
+    "close": 12.57,
+    "volume": 154755695,
+    "plan_qty": 1016,
+    "plan_cost": 12771.12,
+    "status": "pending"
+   },
+   {
+    "symbol": "SOUTHBANK",
+    "ticker": "SOUTHBANK.NS",
+    "name": "The South Indian Bank Limited",
+    "group": "Index ke bahar",
+    "rsi": 32.7,
+    "ret_1y_pct": 28.4,
+    "mcap_cr": 12718,
+    "close": 48.5,
+    "volume": 12054446,
+    "plan_qty": 264,
+    "plan_cost": 12804.0,
+    "status": "pending"
+   }
+  ],
+  "funnel": {
+   "universe": 2475,
+   "data": 2475,
+   "rsi": 630,
+   "volume": 38,
+   "circuit": 35,
+   "return": 6,
+   "mcap": 3,
+   "final": 3
+  },
+  "scan_no": 2,
+  "live_prices": true,
+  "last_scan_at": "2026-12-30T10:08:32+05:30"
  },
  "list_history": [
   {
@@ -1491,28 +1550,28 @@
   "buy_done": "2026-12-30",
   "eod_done": "2026-12-29",
   "rescan_needed": null,
-  "last_scan_at": "2026-12-23T07:42:38+05:30",
+  "last_scan_at": "2026-12-30T10:08:32+05:30",
   "holiday": "2026-12-25"
  },
  "summary": {
-  "total_actual_pl": -954.84,
-  "unrealized_pl_approx": -6683.37,
-  "closed_trades": 8,
+  "total_actual_pl": -2919.34,
+  "unrealized_pl_approx": -6858.24,
+  "closed_trades": 9,
   "wins": 5,
-  "losses": 3,
-  "win_rate_pct": 62.5,
-  "open_positions": 10,
+  "losses": 4,
+  "win_rate_pct": 55.6,
+  "open_positions": 9,
   "max_positions": 10,
-  "invested_open": 116239.26,
-  "cash": 382668.02,
-  "portfolio_value": 492223.91,
+  "invested_open": 103425.94,
+  "cash": 393532.04,
+  "portfolio_value": 490099.74,
   "start_capital": 500000,
   "next_amount": 12762.81,
   "total_tax_paid": 1104.63,
-  "total_charges_paid": 325.32,
+  "total_charges_paid": 367.74,
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-30T09:52:26+05:30",
+ "updated_at": "2026-12-30T10:08:32+05:30",
  "tg_offset": 912526889
 }
