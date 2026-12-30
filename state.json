@@ -1,7 +1,7 @@
 {
  "version": 1,
  "start_capital": 500000,
- "cash": 404773.9,
+ "cash": 391942.7,
  "next_amount": 12762.81,
  "positions": [
   {
@@ -135,6 +135,25 @@
    "target": 325.76,
    "stop": 251.73,
    "last_price": 296.15,
+   "last_checked": "2026-12-30T15:05:00+05:30"
+  },
+  {
+   "symbol": "CYIENTDLM",
+   "ticker": "CYIENTDLM.NS",
+   "name": "Cyient DLM Limited",
+   "group": "Index ke bahar",
+   "mcap_cr": 5088,
+   "rsi": 32.2,
+   "ret_1y_pct": 55.7,
+   "buy_date": "2026-12-30",
+   "buy_time": "2026-12-30T15:05:00+05:30",
+   "buy_price": 640.8,
+   "qty": 20,
+   "invested": 12816.0,
+   "buy_charges": 15.2,
+   "target": 704.88,
+   "stop": 544.68,
+   "last_price": 640.8,
    "last_checked": "2026-12-30T15:05:00+05:30"
   }
  ],
@@ -488,7 +507,10 @@
     "volume": 7725010,
     "plan_qty": 20,
     "plan_cost": 12818.0,
-    "status": "pending"
+    "status": "bought",
+    "sel_order": 4,
+    "selected_at": "2026-12-30T15:06:09+05:30",
+    "pre_open": false
    },
    {
     "symbol": "ADANIPOWER",
@@ -1645,7 +1667,7 @@
  ],
  "daily": {
   "scan_done": "2026-12-30",
-  "sel_counter": 3,
+  "sel_counter": 4,
   "buy_done": "2026-12-30",
   "eod_done": "2026-12-29",
   "rescan_needed": null,
@@ -1659,11 +1681,11 @@
   "wins": 5,
   "losses": 8,
   "win_rate_pct": 38.5,
-  "open_positions": 7,
+  "open_positions": 8,
   "max_positions": 10,
-  "invested_open": 85456.53,
-  "cash": 404773.9,
-  "portfolio_value": 485829.21,
+  "invested_open": 98272.53,
+  "cash": 391942.7,
+  "portfolio_value": 485814.01,
   "start_capital": 500000,
   "next_amount": 12762.81,
   "total_tax_paid": 1104.63,
@@ -1671,6 +1693,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-30T15:05:44+05:30",
- "tg_offset": 912526894
+ "updated_at": "2026-12-30T15:06:10+05:30",
+ "tg_offset": 912526895
 }
