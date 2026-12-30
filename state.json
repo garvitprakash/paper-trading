@@ -1,28 +1,9 @@
 {
  "version": 1,
  "start_capital": 500000,
- "cash": 390572.98,
+ "cash": 399093.68,
  "next_amount": 12762.81,
  "positions": [
-  {
-   "symbol": "RAIN",
-   "ticker": "RAIN.NS",
-   "name": "Rain Industries Limited",
-   "group": "Index ke bahar",
-   "mcap_cr": 5450,
-   "rsi": 29.3,
-   "ret_1y_pct": 22.8,
-   "buy_date": "2026-11-11",
-   "buy_time": "2026-11-11T09:15:00+05:30",
-   "buy_price": 164.93,
-   "qty": 61,
-   "invested": 10060.73,
-   "buy_charges": 11.93,
-   "target": 181.42,
-   "stop": 140.19,
-   "last_price": 140.31,
-   "last_checked": "2026-12-30T12:10:00+05:30"
-  },
   {
    "symbol": "PAISALO",
    "ticker": "PAISALO.NS",
@@ -39,8 +20,8 @@
    "buy_charges": 12.47,
    "target": 80.32,
    "stop": 62.07,
-   "last_price": 69.94,
-   "last_checked": "2026-12-30T12:10:00+05:30"
+   "last_price": 70.03,
+   "last_checked": "2026-12-30T12:25:00+05:30"
   },
   {
    "symbol": "NATIONALUM",
@@ -58,8 +39,8 @@
    "buy_charges": 12.65,
    "target": 317.13,
    "stop": 245.06,
-   "last_price": 278.75,
-   "last_checked": "2026-12-30T12:10:00+05:30"
+   "last_price": 277.55,
+   "last_checked": "2026-12-30T12:25:00+05:30"
   },
   {
    "symbol": "IDEA",
@@ -77,8 +58,8 @@
    "buy_charges": 12.46,
    "target": 12.74,
    "stop": 9.84,
-   "last_price": 10.12,
-   "last_checked": "2026-12-30T12:10:00+05:30"
+   "last_price": 10.08,
+   "last_checked": "2026-12-30T12:25:00+05:30"
   },
   {
    "symbol": "FCL",
@@ -96,8 +77,8 @@
    "buy_charges": 13.75,
    "target": 52.26,
    "stop": 40.38,
-   "last_price": 41.18,
-   "last_checked": "2026-12-30T12:10:00+05:30"
+   "last_price": 41.23,
+   "last_checked": "2026-12-30T12:25:00+05:30"
   },
   {
    "symbol": "ADANIENSOL",
@@ -115,8 +96,8 @@
    "buy_charges": 15.25,
    "target": 1413.94,
    "stop": 1092.59,
-   "last_price": 1222.5,
-   "last_checked": "2026-12-30T12:10:00+05:30"
+   "last_price": 1222.9,
+   "last_checked": "2026-12-30T12:25:00+05:30"
   },
   {
    "symbol": "SAIL",
@@ -134,8 +115,8 @@
    "buy_charges": 15.24,
    "target": 170.27,
    "stop": 131.57,
-   "last_price": 143.06,
-   "last_checked": "2026-12-30T12:10:00+05:30"
+   "last_price": 143.37,
+   "last_checked": "2026-12-30T12:25:00+05:30"
   },
   {
    "symbol": "IBULLSLTD",
@@ -153,8 +134,8 @@
    "buy_charges": 15.16,
    "target": 29.04,
    "stop": 22.44,
-   "last_price": 25.29,
-   "last_checked": "2026-12-30T12:10:00+05:30"
+   "last_price": 25.17,
+   "last_checked": "2026-12-30T12:25:00+05:30"
   },
   {
    "symbol": "PCJEWELLER",
@@ -172,8 +153,8 @@
    "buy_charges": 15.14,
    "target": 13.74,
    "stop": 10.62,
-   "last_price": 12.28,
-   "last_checked": "2026-12-30T12:10:00+05:30"
+   "last_price": 12.39,
+   "last_checked": "2026-12-30T12:25:00+05:30"
   }
  ],
  "trades": [
@@ -406,11 +387,34 @@
    "profit_loss": -1801.47,
    "profit_pct": -15.5,
    "reason": "stoploss"
+  },
+  {
+   "symbol": "RAIN",
+   "name": "Rain Industries Limited",
+   "group": "Index ke bahar",
+   "mcap_cr": 5450,
+   "buy_date": "2026-11-11",
+   "qty": 61,
+   "buy_price": 164.93,
+   "buy_amount": 10060.73,
+   "buy_charges": 11.93,
+   "total_cost": 10072.66,
+   "sell_date": "2026-12-30",
+   "sell_time": "2026-12-30T12:15:00+05:30",
+   "sell_price": 140.09,
+   "sell_amount": 8545.49,
+   "sell_charges": 24.79,
+   "days_held": 49,
+   "tax": 0.0,
+   "net_cash": 8520.7,
+   "profit_loss": -1551.96,
+   "profit_pct": -15.41,
+   "reason": "stoploss"
   }
  ],
  "today_list": {
   "date": "2026-12-30",
-  "created_at": "2026-12-30T12:14:32+05:30",
+  "created_at": "2026-12-30T12:29:33+05:30",
   "scanned": 2475,
   "mcap_unknown": [],
   "items": [
@@ -419,13 +423,27 @@
     "ticker": "SOUTHBANK.NS",
     "name": "The South Indian Bank Limited",
     "group": "Index ke bahar",
-    "rsi": 27.6,
-    "ret_1y_pct": 24.9,
-    "mcap_cr": 12372,
-    "close": 47.2,
+    "rsi": 27.4,
+    "ret_1y_pct": 24.6,
+    "mcap_cr": 12340,
+    "close": 47.06,
     "volume": 12054446,
-    "plan_qty": 271,
-    "plan_cost": 12791.2,
+    "plan_qty": 272,
+    "plan_cost": 12800.32,
+    "status": "pending"
+   },
+   {
+    "symbol": "BANDHANBNK",
+    "ticker": "BANDHANBNK.NS",
+    "name": "Bandhan Bank Limited",
+    "group": "Nifty Smallcap 100",
+    "rsi": 34.2,
+    "ret_1y_pct": 0.3,
+    "mcap_cr": 23554,
+    "close": 146.26,
+    "volume": 35355842,
+    "plan_qty": 88,
+    "plan_cost": 12870.88,
     "status": "pending"
    },
    {
@@ -434,42 +452,28 @@
     "name": "Karur Vysya Bank Limited",
     "group": "Nifty Smallcap 100",
     "rsi": 34.2,
-    "ret_1y_pct": 17.2,
-    "mcap_cr": 29343,
-    "close": 303.5,
+    "ret_1y_pct": 17.0,
+    "mcap_cr": 29314,
+    "close": 303.4,
     "volume": 5457700,
     "plan_qty": 43,
-    "plan_cost": 13050.5,
-    "status": "pending"
-   },
-   {
-    "symbol": "BANDHANBNK",
-    "ticker": "BANDHANBNK.NS",
-    "name": "Bandhan Bank Limited",
-    "group": "Nifty Smallcap 100",
-    "rsi": 34.4,
-    "ret_1y_pct": 0.4,
-    "mcap_cr": 23592,
-    "close": 146.4,
-    "volume": 35355842,
-    "plan_qty": 88,
-    "plan_cost": 12883.2,
+    "plan_cost": 13046.2,
     "status": "pending"
    }
   ],
   "funnel": {
    "universe": 2475,
    "data": 2475,
-   "rsi": 815,
+   "rsi": 822,
    "volume": 49,
    "circuit": 44,
-   "return": 6,
+   "return": 5,
    "mcap": 3,
    "final": 3
   },
-  "scan_no": 4,
+  "scan_no": 5,
   "live_prices": true,
-  "last_scan_at": "2026-12-30T12:14:32+05:30"
+  "last_scan_at": "2026-12-30T12:29:33+05:30"
  },
  "list_history": [
   {
@@ -1573,28 +1577,28 @@
   "buy_done": "2026-12-30",
   "eod_done": "2026-12-29",
   "rescan_needed": null,
-  "last_scan_at": "2026-12-30T12:14:32+05:30",
+  "last_scan_at": "2026-12-30T12:29:33+05:30",
   "holiday": "2026-12-25"
  },
  "summary": {
-  "total_actual_pl": -4720.81,
-  "unrealized_pl_approx": -7521.88,
-  "closed_trades": 10,
+  "total_actual_pl": -6272.77,
+  "unrealized_pl_approx": -5991.51,
+  "closed_trades": 11,
   "wins": 5,
-  "losses": 5,
-  "win_rate_pct": 50.0,
-  "open_positions": 9,
+  "losses": 6,
+  "win_rate_pct": 45.5,
+  "open_positions": 8,
   "max_positions": 10,
-  "invested_open": 104582.16,
-  "cash": 390572.98,
-  "portfolio_value": 487633.26,
+  "invested_open": 94521.43,
+  "cash": 399093.68,
+  "portfolio_value": 487623.6,
   "start_capital": 500000,
   "next_amount": 12762.81,
   "total_tax_paid": 1104.63,
-  "total_charges_paid": 407.64,
+  "total_charges_paid": 444.36,
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-30T12:25:00+05:30",
+ "updated_at": "2026-12-30T12:29:33+05:30",
  "tg_offset": 912526891
 }
