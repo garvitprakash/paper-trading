@@ -1,7 +1,7 @@
 {
  "version": 1,
  "start_capital": 500000,
- "cash": 378986.89,
+ "cash": 390035.6,
  "next_amount": 12762.81,
  "positions": [
   {
@@ -20,8 +20,8 @@
    "buy_charges": 12.47,
    "target": 80.32,
    "stop": 62.07,
-   "last_price": 71.1,
-   "last_checked": "2026-12-30T15:25:00+05:30"
+   "last_price": 70.08,
+   "last_checked": "2026-12-31T09:40:00+05:30"
   },
   {
    "symbol": "NATIONALUM",
@@ -39,8 +39,8 @@
    "buy_charges": 12.65,
    "target": 317.13,
    "stop": 245.06,
-   "last_price": 275.2,
-   "last_checked": "2026-12-30T15:25:00+05:30"
+   "last_price": 287.65,
+   "last_checked": "2026-12-31T09:40:00+05:30"
   },
   {
    "symbol": "ADANIENSOL",
@@ -58,8 +58,8 @@
    "buy_charges": 15.25,
    "target": 1413.94,
    "stop": 1092.59,
-   "last_price": 1223.8,
-   "last_checked": "2026-12-30T15:25:00+05:30"
+   "last_price": 1218.7,
+   "last_checked": "2026-12-31T09:40:00+05:30"
   },
   {
    "symbol": "SAIL",
@@ -77,8 +77,8 @@
    "buy_charges": 15.24,
    "target": 170.27,
    "stop": 131.57,
-   "last_price": 142.48,
-   "last_checked": "2026-12-30T15:25:00+05:30"
+   "last_price": 145.3,
+   "last_checked": "2026-12-31T09:40:00+05:30"
   },
   {
    "symbol": "IBULLSLTD",
@@ -96,8 +96,8 @@
    "buy_charges": 15.16,
    "target": 29.04,
    "stop": 22.44,
-   "last_price": 24.7,
-   "last_checked": "2026-12-30T15:25:00+05:30"
+   "last_price": 24.61,
+   "last_checked": "2026-12-31T09:40:00+05:30"
   },
   {
    "symbol": "PCJEWELLER",
@@ -115,27 +115,8 @@
    "buy_charges": 15.14,
    "target": 13.74,
    "stop": 10.62,
-   "last_price": 12.14,
-   "last_checked": "2026-12-30T15:25:00+05:30"
-  },
-  {
-   "symbol": "CUPID",
-   "ticker": "CUPID.NS",
-   "name": "Cupid Limited",
-   "group": "Nifty Smallcap 100",
-   "mcap_cr": 39762,
-   "rsi": 25.8,
-   "ret_1y_pct": 190.5,
-   "buy_date": "2026-12-30",
-   "buy_time": "2026-12-30T15:05:00+05:30",
-   "buy_price": 296.15,
-   "qty": 44,
-   "invested": 13030.6,
-   "buy_charges": 15.46,
-   "target": 325.76,
-   "stop": 251.73,
-   "last_price": 296.0,
-   "last_checked": "2026-12-30T15:25:00+05:30"
+   "last_price": 12.27,
+   "last_checked": "2026-12-31T09:40:00+05:30"
   },
   {
    "symbol": "CYIENTDLM",
@@ -153,8 +134,8 @@
    "buy_charges": 15.2,
    "target": 704.88,
    "stop": 544.68,
-   "last_price": 640.5,
-   "last_checked": "2026-12-30T15:25:00+05:30"
+   "last_price": 623.7,
+   "last_checked": "2026-12-31T09:40:00+05:30"
   },
   {
    "symbol": "ADANIPOWER",
@@ -172,8 +153,8 @@
    "buy_charges": 15.35,
    "target": 200.49,
    "stop": 154.92,
-   "last_price": 184.47,
-   "last_checked": "2026-12-30T15:25:00+05:30"
+   "last_price": 184.31,
+   "last_checked": "2026-12-31T09:40:00+05:30"
   }
  ],
  "trades": [
@@ -475,11 +456,34 @@
    "profit_loss": -1779.61,
    "profit_pct": -15.33,
    "reason": "stoploss"
+  },
+  {
+   "symbol": "CUPID",
+   "name": "Cupid Limited",
+   "group": "Nifty Smallcap 100",
+   "mcap_cr": 39762,
+   "buy_date": "2026-12-30",
+   "qty": 44,
+   "buy_price": 296.15,
+   "buy_amount": 13030.6,
+   "buy_charges": 15.46,
+   "total_cost": 13046.06,
+   "sell_date": "2026-12-31",
+   "sell_time": "2026-12-31T09:30:00+05:30",
+   "sell_price": 251.73,
+   "sell_amount": 11076.12,
+   "sell_charges": 27.41,
+   "days_held": 1,
+   "tax": 0.0,
+   "net_cash": 11048.71,
+   "profit_loss": -1997.35,
+   "profit_pct": -15.31,
+   "reason": "stoploss"
   }
  ],
  "today_list": {
   "date": "2026-12-31",
-  "created_at": "2026-12-31T07:42:35+05:30",
+  "created_at": "2026-12-31T09:42:11+05:30",
   "scanned": 2475,
   "mcap_unknown": [],
   "items": [
@@ -488,57 +492,43 @@
     "ticker": "SOUTHBANK.NS",
     "name": "The South Indian Bank Limited",
     "group": "Index ke bahar",
-    "rsi": 28.7,
-    "ret_1y_pct": 28.4,
-    "mcap_cr": 12206,
-    "close": 47.72,
-    "volume": 12054446,
-    "plan_qty": 268,
-    "plan_cost": 12788.96,
+    "rsi": 26.3,
+    "ret_1y_pct": 21.4,
+    "mcap_cr": 12198,
+    "close": 46.52,
+    "volume": 12624036,
+    "plan_qty": 275,
+    "plan_cost": 12793.0,
     "status": "pending"
    },
    {
-    "symbol": "LOTUSDEV",
-    "ticker": "LOTUSDEV.NS",
-    "name": "Sri Lotus Developers and Realty Limited",
-    "group": "Index ke bahar",
-    "rsi": 30.9,
-    "ret_1y_pct": 24.2,
-    "mcap_cr": 8765,
-    "close": 199.26,
-    "volume": 5709644,
-    "plan_qty": 65,
-    "plan_cost": 12951.9,
-    "status": "pending"
-   },
-   {
-    "symbol": "EDELWEISS",
-    "ticker": "EDELWEISS.NS",
-    "name": "Edelweiss Financial Services Limited",
-    "group": "Index ke bahar",
-    "rsi": 34.7,
-    "ret_1y_pct": 0.8,
-    "mcap_cr": 10470,
-    "close": 108.9,
-    "volume": 6966546,
-    "plan_qty": 118,
-    "plan_cost": 12850.2,
+    "symbol": "HFCL",
+    "ticker": "HFCL.NS",
+    "name": "HFCL Limited",
+    "group": "Nifty Smallcap 100",
+    "rsi": 32.4,
+    "ret_1y_pct": 139.8,
+    "mcap_cr": 24873,
+    "close": 162.54,
+    "volume": 10774973,
+    "plan_qty": 79,
+    "plan_cost": 12840.66,
     "status": "pending"
    }
   ],
   "funnel": {
    "universe": 2475,
-   "data": 2475,
-   "rsi": 659,
-   "volume": 39,
-   "circuit": 38,
-   "return": 4,
-   "mcap": 3,
-   "final": 3
+   "data": 2474,
+   "rsi": 876,
+   "volume": 51,
+   "circuit": 47,
+   "return": 3,
+   "mcap": 2,
+   "final": 2
   },
-  "scan_no": 1,
-  "live_prices": false,
-  "last_scan_at": "2026-12-31T07:42:35+05:30"
+  "scan_no": 2,
+  "live_prices": true,
+  "last_scan_at": "2026-12-31T09:42:11+05:30"
  },
  "list_history": [
   {
@@ -1723,31 +1713,31 @@
  "daily": {
   "scan_done": "2026-12-31",
   "sel_counter": 0,
-  "buy_done": "2026-12-30",
+  "buy_done": "2026-12-31",
   "eod_done": "2026-12-30",
   "rescan_needed": null,
-  "last_scan_at": "2026-12-31T07:42:35+05:30",
+  "last_scan_at": "2026-12-31T09:42:11+05:30",
   "holiday": "2026-12-25"
  },
  "summary": {
-  "total_actual_pl": -9668.2,
-  "unrealized_pl_approx": -3435.1,
-  "closed_trades": 13,
+  "total_actual_pl": -11665.55,
+  "unrealized_pl_approx": -3189.73,
+  "closed_trades": 14,
   "wins": 5,
-  "losses": 8,
-  "win_rate_pct": 38.5,
-  "open_positions": 9,
+  "losses": 9,
+  "win_rate_pct": 35.7,
+  "open_positions": 8,
   "max_positions": 10,
-  "invested_open": 111212.99,
-  "cash": 378986.89,
-  "portfolio_value": 486764.78,
+  "invested_open": 98182.39,
+  "cash": 390035.6,
+  "portfolio_value": 485028.26,
   "start_capital": 500000,
   "next_amount": 12762.81,
   "total_tax_paid": 1104.63,
-  "total_charges_paid": 521.89,
+  "total_charges_paid": 564.76,
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2026-12-31T09:27:50+05:30",
+ "updated_at": "2026-12-31T09:42:11+05:30",
  "tg_offset": 912526897
 }
