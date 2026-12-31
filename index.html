@@ -167,14 +167,14 @@ function render(st){
   // ---- abhi ke stock
   h += `<section><h2>💼 Abhi ke Stock (hamare paas)</h2>`;
   if(st.positions && st.positions.length){
-    h += `<div class="note">Target = ${S.take_profit_pct||10}% profit par bikri | Stop = ${S.stop_loss_pct||15}% loss par bikri | P/L andazan (kharche kaate bina)</div>
-      <div class="scroll"><table><thead><tr><th>Stock</th><th class="l">Index</th><th>Market cap (cr)</th><th>Kharid date</th><th>Qty</th><th>Kharid bhaav</th><th>Lagaya</th><th>Abhi bhaav</th><th>P/L %</th><th>P/L ₹</th><th>Target</th><th>Stop</th></tr></thead><tbody>`;
+    h += `<div class="note">Target = ${S.take_profit_pct||10}% profit par bikri | ${S.stop_loss_pct||15}% neeche jane par alert (bikri aap Telegram se karoge) | P/L andazan (kharche kaate bina)</div>
+      <div class="scroll"><table><thead><tr><th>Stock</th><th class="l">Index</th><th>Market cap (cr)</th><th>Kharid date</th><th>Qty</th><th>Kharid bhaav</th><th>Lagaya</th><th>Abhi bhaav</th><th>P/L %</th><th>P/L ₹</th><th>Target</th><th>Alert bhaav</th></tr></thead><tbody>`;
     st.positions.forEach(p=>{
       const lp = p.last_price ?? p.buy_price; const pp = (lp-p.buy_price)*p.qty; const pc = (lp/p.buy_price-1)*100;
       h += `<tr><td class="stock">${esc(p.symbol)}</td><td class="l">${esc(p.group)}</td><td>${cr(p.mcap_cr)}</td><td>${fd(p.buy_date)}</td><td>${p.qty}</td>
             <td>${rs(p.buy_price)}</td><td>${rs(p.invested)}</td><td>${rs(lp)}</td>
             <td class="${cls(pc)}">${pc>0?'+':''}${pc.toFixed(2)}%</td><td class="${cls(pp)}">${rs(pp)}</td>
-            <td>${rs(p.target)}</td><td>${rs(p.stop)}</td></tr>`;
+            <td>${rs(p.target)}</td><td>${rs(p.stop)}${p.loss_alerted?' <span class="badge b-red">⚠️ alert</span>':''}</td></tr>`;
     });
     h += `</tbody></table></div>`;
   } else h += `<div class="empty">Abhi koi stock hamare paas nahi hai.</div>`;
@@ -196,7 +196,7 @@ function render(st){
       h += `<tr><td class="stock">${esc(t.symbol)}</td><td class="l">${esc(t.group)}</td><td>${cr(t.mcap_cr)}</td><td>${fd(t.buy_date)}</td><td>${t.qty}</td><td>${rs(t.buy_amount)}</td>
             <td>${fd(t.sell_date)}</td><td>${rs(t.sell_amount)}</td><td>${t.days_held}</td><td>${rs(ch)}</td><td>${rs(t.tax)}</td>
             <td>${rs(t.net_cash)}</td><td class="${cls(t.profit_loss)}">${t.profit_loss>0?'+':''}${rs(t.profit_loss)} (${t.profit_pct}%)</td>
-            <td class="l"><span class="badge ${t.reason==='target'?'b-green':'b-red'}">${t.reason==='target'?(S.take_profit_pct||10)+'% profit':(S.stop_loss_pct||15)+'% loss'}</span></td></tr>`;
+            <td class="l"><span class="badge ${t.reason==='target'?'b-green':'b-red'}">${t.reason==='target'?(S.take_profit_pct||10)+'% profit':(t.reason==='manual'?'Aapne becha':(S.stop_loss_pct||15)+'% loss')}</span></td></tr>`;
     });
     h += `</tbody><tfoot><tr><td>Total</td><td></td><td></td><td></td><td></td><td>${rs(T.buy)}</td><td></td><td>${rs(T.sell)}</td><td></td>
           <td>${rs(T.ch)}</td><td>${rs(T.tax)}</td><td>${rs(T.net)}</td><td class="${cls(T.pl)}">${T.pl>0?'+':''}${rs(T.pl)}</td><td></td></tr></tfoot></table></div>`;

@@ -493,7 +493,8 @@ def how_to_reply_text(cfg, rescan=False):
             "• Kai stock: 1 4 7   (beech me space ya comma)\n"
             "• Upar ke utne stock jitni jagah khaali hai: sab\n"
             "• Aaj kuch nahi kharidna: 0\n"
-            "• List dobara dekhni hai: list\n\n" + timing)
+            "• List dobara dekhni hai: list\n"
+            "• Apna koi stock bechna hai: becho NAAM (jaise: becho RAIN)\n\n" + timing)
 
 
 def funnel_text(cfg, F):
@@ -551,6 +552,8 @@ def run_scan(cfg, st, now, rescan=False, periodic=False):
     mins = now.hour * 60 + now.minute
     free = cfg["max_positions"] - len(st["positions"])
     old = st.get("today_list")
+    if not rescan:
+        remind_losers(cfg, st, now)
 
     if free <= 0:
         # 10/10 stock hain: market scan ki zaroorat nahi, sirf apne stock dekhne hain
@@ -569,7 +572,7 @@ def run_scan(cfg, st, now, rescan=False, periodic=False):
     if not uni:
         warn_once(st, now, "⚠️ Aaj ki list nahi ban saki: NSE se stock ki list nahi mil rahi. Program 15 minute baad phir koshish karega.")
         return
-    held = {p["symbol"] for p in st["positions"]}
+    held = {p["symbol"] for p in st["positions"]} | loss_symbols(st)   # nuksaan me bike stock list me nahi aayenge
     keep_today = mins >= 9 * 60 + 30            # market khulne ke baad aaj ka (abhi ka) bhaav bhi gino
     after_close = mins >= 15 * 60 + 45
     print("Scan shuru: %d stock, live bhaav=%s" % (len(uni), keep_today and not after_close))
@@ -712,6 +715,10 @@ def parse_reply(text):
     t = (text or "").strip().lower()
     if not t:
         return "help", []
+    ms = re.match(r"^/?(becho|bech|sell|sale)\s+(.+)$", t)
+    if ms:
+        names = [x.upper() for x in re.split(r"[\s,;]+", ms.group(2)) if x]
+        return "sell", names
     if t in ("list", "/list", "lists"):
         return "list", []
     if t in ("sab", "sabhi", "saare", "sare", "all", "/all"):
@@ -886,14 +893,18 @@ def run_poll(cfg, st, now, wait=40):
         m = u.get("message")
         if not m or str(m.get("chat", {}).get("id")) != chat:
             continue
-        if m.get("date", 0) < created_ts:
-            continue  # list banne se pehle ka message
         txt = m.get("text")
         if txt is None:
             continue
+        kind, names = parse_reply(txt)
+        day_start = datetime(now.year, now.month, now.day, tzinfo=IST).timestamp()
+        if m.get("date", 0) < created_ts and not (kind == "sell" and m.get("date", 0) >= day_start):
+            continue  # list banne se pehle ka message (bikri ka hukam aaj ka ho to chalega)
         now2 = now_ist()
         try:
-            if handle_reply(cfg, st, now2, txt):
+            if kind == "sell":
+                handle_sell(cfg, st, now2, names)
+            elif handle_reply(cfg, st, now2, txt):
                 want_buy = True
         except Exception:  # noqa
             print(traceback.format_exc())
@@ -950,6 +961,9 @@ def fill_slots(cfg, st, now, intra, open_mode):
             break
         if it["symbol"] in held:
             it["status"] = "already"
+            continue
+        if it["symbol"] in loss_symbols(st):
+            it["status"] = "locked"
             continue
         df = intra.get(it["ticker"])
         use_open = bool(open_mode and it.get("pre_open"))
@@ -1079,14 +1093,23 @@ def do_sell(cfg, st, pos, price, ts, reason):
     st["positions"] = [p for p in st["positions"] if p["symbol"] != pos["symbol"]]
     st["cash"] = round(st["cash"] + net_cash, 2)
     old_amt = st["next_amount"]
-    if reason == "target":
+    if reason == "target" or (reason == "manual" and pl > 0):
         st["next_amount"] = round(st["next_amount"] * (1 + cfg["increase_pct_after_profit_sale"] / 100), 2)
     return trade, old_amt
 
 
+def loss_symbols(st):
+    """Jo stock kabhi nuksaan par bike hain (list me dobara nahi aayenge)"""
+    return {t["symbol"] for t in st.get("trades", []) if t["sell_price"] < t["buy_price"]}
+
+
 def notify_sell(cfg, st, tr, old_amt):
-    why = ("🎯 %g%% profit pura hua" % cfg["take_profit_pct"]) if tr["reason"] == "target" else \
-          ("🛑 %g%% loss (stop-loss) laga" % cfg["stop_loss_pct"])
+    if tr["reason"] == "target":
+        why = "🎯 %g%% profit pura hua" % cfg["take_profit_pct"]
+    elif tr["reason"] == "manual":
+        why = "✋ Aapke kehne par becha"
+    else:
+        why = "🛑 %g%% loss (stop-loss) laga" % cfg["stop_loss_pct"]
     icon = "✅" if tr["profit_loss"] > 0 else "🔴"
     tot = sum(t["profit_loss"] for t in st["trades"])
     msg = ("%s BECHA: %s (%s | MCap %s cr)\n%s\n"
@@ -1101,10 +1124,78 @@ def notify_sell(cfg, st, tr, old_amt):
         tr["days_held"], inr(tr["buy_charges"] + tr["sell_charges"]), inr(tr["tax"]), inr(tr["net_cash"]),
         inr(tr["profit_loss"]), tr["profit_pct"], inr(tot),
         len(st["positions"]), cfg["max_positions"], inr(st["cash"]))
-    if tr["reason"] == "target":
+    if tr["reason"] == "target" or (tr["reason"] == "manual" and tr["profit_loss"] > 0):
         msg += "\nAgli kharid ki rakam: %s -> %s (%g%% badhi)" % (inr(old_amt), inr(st["next_amount"]),
                                                           cfg["increase_pct_after_profit_sale"])
+    if tr["sell_price"] < tr["buy_price"]:
+        msg += "\nℹ️ Nuksaan me bika, isliye %s ab list me dobara nahi aayega." % tr["symbol"]
     notify(msg)
+
+
+def notify_loss_alert(cfg, pos):
+    lp = pos.get("last_price") or pos["buy_price"]
+    pc = (lp / pos["buy_price"] - 1) * 100
+    loss = (lp - pos["buy_price"]) * pos["qty"]
+    notify("⚠️ %g%% NUKSAAN ALERT: %s\n"
+           "Kharid %s | Abhi %s (%.1f%%)\n"
+           "%d share | Abhi ka nuksaan lagbhag %s\n\n"
+           "Ye stock apne aap NAHI bikega. Bechna ho to Telegram me likhiye:\n"
+           "becho %s" % (cfg["stop_loss_pct"], pos["symbol"], inr(pos["buy_price"]), inr(lp), pc,
+                         pos["qty"], inr(abs(loss)), pos["symbol"]))
+
+
+def remind_losers(cfg, st, now):
+    """Roz subah: jo stock -15% ke neeche hain unki yaad (ek line)"""
+    d = st["daily"]
+    if d.get("loss_reminded") == str(now.date()):
+        return
+    rows = []
+    for p in st["positions"]:
+        lp = p.get("last_price") or p["buy_price"]
+        if p.get("loss_alerted") and lp <= p["stop"]:
+            rows.append("• %s: kharid %s, abhi %s (%.1f%%) -> becho %s" %
+                        (p["symbol"], inr(p["buy_price"]), inr(lp), (lp / p["buy_price"] - 1) * 100, p["symbol"]))
+    d["loss_reminded"] = str(now.date())
+    if rows:
+        notify("🔔 Ye stock abhi bhi %g%% se zyada nuksaan me hain (apne aap nahi bikenge):\n%s" %
+               (cfg["stop_loss_pct"], "\n".join(rows)))
+
+
+def handle_sell(cfg, st, now, names):
+    """'becho RAIN' - aapke kehne par abhi ke bhaav par bechna"""
+    d = st["daily"]
+    today = now.date()
+    mins = now.hour * 60 + now.minute
+    if d.get("holiday") == str(today) or mins < 9 * 60 + 15 or mins >= 15 * 60 + 30:
+        notify("⏰ Market abhi band hai. Bikri sirf market ke time (9:15 am se 3:30 pm) hoti hai. "
+               "Tab dobara 'becho %s' bhejiye." % (names[0] if names else "NAAM"))
+        return
+    held = {p["symbol"].upper(): p for p in st["positions"]}
+    found, problems = [], []
+    for nm in names:
+        p = held.get(nm.upper())
+        if p is None:
+            problems.append("%s: ye stock hamare paas nahi hai" % nm.upper())
+        elif p not in found:
+            found.append(p)
+    intra = get_intraday([p["ticker"] for p in found]) if found else {}
+    sold = False
+    for p in found:
+        px, ts, _ = _price_for(intra.get(p["ticker"]), today, False)
+        if px is None or px <= 0:
+            problems.append("%s: abhi ka bhaav nahi mila, thodi der baad dobara bhejiye" % p["symbol"])
+            continue
+        tr, old_amt = do_sell(cfg, st, p, px, ts, "manual")
+        notify_sell(cfg, st, tr, old_amt)
+        sold = True
+    if problems:
+        notify("⚠️ Ye nahi ho paya:\n" + "\n".join("• " + x for x in problems))
+    hh, mm = [int(x) for x in cfg["last_buy_time"].split(":")]
+    if sold and mins <= hh * 60 + mm:
+        tl = st.get("today_list")
+        queued = selected_count(tl) if tl and tl.get("date") == str(today) else 0
+        if cfg["max_positions"] - len(st["positions"]) - queued > 0:
+            d["rescan_needed"] = str(today)   # jagah khaali: kuch minute me naya scan
 
 
 def run_check(cfg, st, now):
@@ -1134,6 +1225,7 @@ def run_check(cfg, st, now):
     intra = get_intraday(tickers)
 
     sells = []
+    alerts = []
     for pos in list(st["positions"]):
         df = intra.get(pos["ticker"])
         if df is None:
@@ -1145,9 +1237,9 @@ def run_check(cfg, st, now):
         hit = None
         for ts, r in newbars.iterrows():
             o, h, l = float(r["Open"]), float(r["High"]), float(r["Low"])
-            if l <= pos["stop"]:
-                hit = ("stoploss", min(o, pos["stop"]), ts)  # gap-down me open bhaav
-                break
+            if l <= pos["stop"] and not pos.get("loss_alerted"):
+                pos["loss_alerted"] = ts.isoformat()   # sirf ek baar message; bikri aap karoge
+                alerts.append(pos)
             if h >= pos["target"]:
                 hit = ("target", max(o, pos["target"]), ts)  # gap-up me open bhaav
                 break
@@ -1158,6 +1250,9 @@ def run_check(cfg, st, now):
     for pos, (reason, price, ts) in sells:
         tr, old_amt = do_sell(cfg, st, pos, price, ts, reason)
         notify_sell(cfg, st, tr, old_amt)
+    for pos in alerts:
+        if pos in st["positions"]:
+            notify_loss_alert(cfg, pos)
 
     # aapke chune hue stock (jo jagah na hone se ruke the) kharidna, market band hone se pehle tak
     hh, mm = [int(x) for x in cfg["last_buy_time"].split(":")]
