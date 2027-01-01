@@ -1,9 +1,29 @@
 {
  "version": 1,
  "start_capital": 500000,
- "cash": 500000.0,
+ "cash": 489978.85,
  "next_amount": 10000.0,
- "positions": [],
+ "positions": [
+  {
+   "symbol": "HFCL",
+   "ticker": "HFCL.NS",
+   "name": "HFCL Limited",
+   "group": "Nifty Smallcap 100",
+   "mcap_cr": 24680,
+   "rsi": 31.8,
+   "ret_1y_pct": 134.0,
+   "buy_date": "2027-01-01",
+   "buy_time": "2027-01-01T09:40:00+05:30",
+   "buy_price": 161.44,
+   "qty": 62,
+   "invested": 10009.28,
+   "buy_charges": 11.87,
+   "target": 177.58,
+   "stop": 137.22,
+   "last_price": 161.44,
+   "last_checked": "2027-01-01T09:40:00+05:30"
+  }
+ ],
  "trades": [],
  "today_list": {
   "date": "2027-01-01",
@@ -37,7 +57,10 @@
     "volume": 9242931,
     "plan_qty": 62,
     "plan_cost": 10029.74,
-    "status": "pending"
+    "status": "bought",
+    "sel_order": 1,
+    "selected_at": "2027-01-01T09:43:32+05:30",
+    "pre_open": false
    }
   ],
   "funnel": {
@@ -61,21 +84,21 @@
   "last_scan_at": "2027-01-01T09:42:56+05:30",
   "scan_done": "2027-01-01",
   "rescan_needed": null,
-  "sel_counter": 0,
+  "sel_counter": 1,
   "buy_done": "2027-01-01"
  },
  "summary": {
   "total_actual_pl": 0,
-  "unrealized_pl_approx": 0,
+  "unrealized_pl_approx": 0.0,
   "closed_trades": 0,
   "wins": 0,
   "losses": 0,
   "win_rate_pct": null,
-  "open_positions": 0,
+  "open_positions": 1,
   "max_positions": 10,
-  "invested_open": 0,
-  "cash": 500000.0,
-  "portfolio_value": 500000.0,
+  "invested_open": 10009.28,
+  "cash": 489978.85,
+  "portfolio_value": 499988.13,
   "start_capital": 500000,
   "next_amount": 10000.0,
   "total_tax_paid": 0,
@@ -83,5 +106,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2027-01-01T09:42:56+05:30"
+ "updated_at": "2027-01-01T09:43:32+05:30",
+ "tg_offset": 912526898
 }
