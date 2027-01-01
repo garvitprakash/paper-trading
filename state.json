@@ -1,7 +1,7 @@
 {
  "version": 1,
  "start_capital": 500000,
- "cash": 489978.85,
+ "cash": 479959.7,
  "next_amount": 10000.0,
  "positions": [
   {
@@ -22,6 +22,25 @@
    "stop": 137.22,
    "last_price": 165.69,
    "last_checked": "2027-01-01T11:00:00+05:30"
+  },
+  {
+   "symbol": "SOUTHBANK",
+   "ticker": "SOUTHBANK.NS",
+   "name": "The South Indian Bank Limited",
+   "group": "Index ke bahar",
+   "mcap_cr": 12149,
+   "rsi": 27.5,
+   "ret_1y_pct": 22.1,
+   "buy_date": "2027-01-01",
+   "buy_time": "2027-01-01T11:05:00+05:30",
+   "buy_price": 46.33,
+   "qty": 216,
+   "invested": 10007.28,
+   "buy_charges": 11.87,
+   "target": 50.96,
+   "stop": 39.38,
+   "last_price": 46.33,
+   "last_checked": "2027-01-01T11:05:00+05:30"
   }
  ],
  "trades": [],
@@ -57,7 +76,10 @@
     "volume": 17315065,
     "plan_qty": 216,
     "plan_cost": 10005.12,
-    "status": "pending"
+    "status": "bought",
+    "sel_order": 2,
+    "selected_at": "2027-01-01T11:05:51+05:30",
+    "pre_open": false
    }
   ],
   "funnel": {
@@ -81,7 +103,7 @@
   "last_scan_at": "2027-01-01T11:05:24+05:30",
   "scan_done": "2027-01-01",
   "rescan_needed": null,
-  "sel_counter": 1,
+  "sel_counter": 2,
   "buy_done": "2027-01-01"
  },
  "summary": {
@@ -91,11 +113,11 @@
   "wins": 0,
   "losses": 0,
   "win_rate_pct": null,
-  "open_positions": 1,
+  "open_positions": 2,
   "max_positions": 10,
-  "invested_open": 10009.28,
-  "cash": 489978.85,
-  "portfolio_value": 500251.63,
+  "invested_open": 20016.56,
+  "cash": 479959.7,
+  "portfolio_value": 500239.76,
   "start_capital": 500000,
   "next_amount": 10000.0,
   "total_tax_paid": 0,
@@ -103,6 +125,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2027-01-01T11:05:24+05:30",
- "tg_offset": 912526898
+ "updated_at": "2027-01-01T11:05:52+05:30",
+ "tg_offset": 912526899
 }
