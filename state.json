@@ -20,8 +20,8 @@
    "buy_charges": 11.87,
    "target": 177.58,
    "stop": 137.22,
-   "last_price": 165.94,
-   "last_checked": "2027-01-01T11:15:00+05:30"
+   "last_price": 165.29,
+   "last_checked": "2027-01-01T11:30:00+05:30"
   },
   {
    "symbol": "SOUTHBANK",
@@ -39,8 +39,8 @@
    "buy_charges": 11.87,
    "target": 50.96,
    "stop": 39.38,
-   "last_price": 46.4,
-   "last_checked": "2027-01-01T11:15:00+05:30"
+   "last_price": 46.28,
+   "last_checked": "2027-01-01T11:30:00+05:30"
   }
  ],
  "trades": [],
@@ -85,22 +85,22 @@
   "funnel": {
    "universe": 2475,
    "data": 2475,
-   "rsi": 596,
-   "volume": 42,
-   "circuit": 39,
-   "return": 4,
-   "mcap": 2,
-   "final": 2
+   "rsi": 590,
+   "volume": 39,
+   "circuit": 36,
+   "return": 3,
+   "mcap": 1,
+   "final": 1
   },
   "scan_no": 3,
   "live_prices": true,
-  "last_scan_at": "2027-01-01T11:05:24+05:30"
+  "last_scan_at": "2027-01-01T11:32:41+05:30"
  },
  "list_history": [],
  "snapshots": [],
  "daily": {
   "loss_reminded": "2027-01-01",
-  "last_scan_at": "2027-01-01T11:05:24+05:30",
+  "last_scan_at": "2027-01-01T11:32:41+05:30",
   "scan_done": "2027-01-01",
   "rescan_needed": null,
   "sel_counter": 2,
@@ -108,7 +108,7 @@
  },
  "summary": {
   "total_actual_pl": 0,
-  "unrealized_pl_approx": 294.12,
+  "unrealized_pl_approx": 227.9,
   "closed_trades": 0,
   "wins": 0,
   "losses": 0,
@@ -117,7 +117,7 @@
   "max_positions": 10,
   "invested_open": 20016.56,
   "cash": 479959.7,
-  "portfolio_value": 500270.38,
+  "portfolio_value": 500204.16,
   "start_capital": 500000,
   "next_amount": 10000.0,
   "total_tax_paid": 0,
@@ -125,6 +125,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2027-01-01T11:18:27+05:30",
+ "updated_at": "2027-01-01T11:32:41+05:30",
  "tg_offset": 912526899
 }
