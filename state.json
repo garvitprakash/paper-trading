@@ -7,103 +7,62 @@
  "trades": [],
  "today_list": {
   "date": "2027-01-01",
-  "created_at": "2027-01-01T07:42:08+05:30",
+  "created_at": "2027-01-01T09:42:56+05:30",
   "scanned": 2475,
   "mcap_unknown": [],
   "items": [
-   {
-    "symbol": "CUPID",
-    "ticker": "CUPID.NS",
-    "name": "Cupid Limited",
-    "group": "Nifty Smallcap 100",
-    "rsi": 25.5,
-    "ret_1y_pct": 186.9,
-    "mcap_cr": 26644,
-    "close": 292.05,
-    "volume": 85259740,
-    "plan_qty": 35,
-    "plan_cost": 10221.75,
-    "status": "pending"
-   },
    {
     "symbol": "SOUTHBANK",
     "ticker": "SOUTHBANK.NS",
     "name": "The South Indian Bank Limited",
     "group": "Index ke bahar",
-    "rsi": 26.4,
-    "ret_1y_pct": 23.3,
-    "mcap_cr": 12036,
-    "close": 46.55,
-    "volume": 12624036,
-    "plan_qty": 215,
-    "plan_cost": 10008.25,
+    "rsi": 26.0,
+    "ret_1y_pct": 21.4,
+    "mcap_cr": 12070,
+    "close": 46.04,
+    "volume": 17315065,
+    "plan_qty": 218,
+    "plan_cost": 10036.72,
     "status": "pending"
    },
    {
-    "symbol": "IBULLSLTD",
-    "ticker": "IBULLSLTD.NS",
-    "name": "Indiabulls Limited",
-    "group": "Index ke bahar",
-    "rsi": 27.9,
-    "ret_1y_pct": 39.8,
-    "mcap_cr": 5750,
-    "close": 24.63,
-    "volume": 8010612,
-    "plan_qty": 407,
-    "plan_cost": 10024.41,
-    "status": "pending"
-   },
-   {
-    "symbol": "PCJEWELLER",
-    "ticker": "PCJEWELLER.NS",
-    "name": "PC Jeweller Limited",
-    "group": "Index ke bahar",
-    "rsi": 28.6,
-    "ret_1y_pct": 31.0,
-    "mcap_cr": 12665,
-    "close": 11.99,
-    "volume": 347404372,
-    "plan_qty": 835,
-    "plan_cost": 10011.65,
-    "status": "pending"
-   },
-   {
-    "symbol": "ADANIPOWER",
-    "ticker": "ADANIPOWER.NS",
-    "name": "Adani Power Limited",
-    "group": "Nifty Next 50",
-    "rsi": 32.5,
-    "ret_1y_pct": 25.2,
-    "mcap_cr": 359949,
-    "close": 181.1,
-    "volume": 38304606,
-    "plan_qty": 56,
-    "plan_cost": 10141.6,
+    "symbol": "HFCL",
+    "ticker": "HFCL.NS",
+    "name": "HFCL Limited",
+    "group": "Nifty Smallcap 100",
+    "rsi": 31.8,
+    "ret_1y_pct": 134.0,
+    "mcap_cr": 24680,
+    "close": 161.77,
+    "volume": 9242931,
+    "plan_qty": 62,
+    "plan_cost": 10029.74,
     "status": "pending"
    }
   ],
   "funnel": {
    "universe": 2475,
    "data": 2475,
-   "rsi": 905,
-   "volume": 66,
-   "circuit": 59,
-   "return": 9,
-   "mcap": 5,
-   "final": 5
+   "rsi": 702,
+   "volume": 46,
+   "circuit": 42,
+   "return": 4,
+   "mcap": 2,
+   "final": 2
   },
-  "scan_no": 1,
-  "live_prices": false,
-  "last_scan_at": "2027-01-01T07:42:08+05:30"
+  "scan_no": 2,
+  "live_prices": true,
+  "last_scan_at": "2027-01-01T09:42:56+05:30"
  },
  "list_history": [],
  "snapshots": [],
  "daily": {
   "loss_reminded": "2027-01-01",
-  "last_scan_at": "2027-01-01T07:42:08+05:30",
+  "last_scan_at": "2027-01-01T09:42:56+05:30",
   "scan_done": "2027-01-01",
   "rescan_needed": null,
-  "sel_counter": 0
+  "sel_counter": 0,
+  "buy_done": "2027-01-01"
  },
  "summary": {
   "total_actual_pl": 0,
@@ -124,5 +83,5 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2027-01-01T09:28:41+05:30"
+ "updated_at": "2027-01-01T09:42:56+05:30"
 }
