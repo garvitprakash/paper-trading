@@ -20,8 +20,8 @@
    "buy_charges": 11.87,
    "target": 177.58,
    "stop": 137.22,
-   "last_price": 165.88,
-   "last_checked": "2027-01-01T10:35:00+05:30"
+   "last_price": 165.6,
+   "last_checked": "2027-01-01T10:50:00+05:30"
   }
  ],
  "trades": [],
@@ -89,7 +89,7 @@
  },
  "summary": {
   "total_actual_pl": 0,
-  "unrealized_pl_approx": 275.28,
+  "unrealized_pl_approx": 257.92,
   "closed_trades": 0,
   "wins": 0,
   "losses": 0,
@@ -98,7 +98,7 @@
   "max_positions": 10,
   "invested_open": 10009.28,
   "cash": 489978.85,
-  "portfolio_value": 500263.41,
+  "portfolio_value": 500246.05,
   "start_capital": 500000,
   "next_amount": 10000.0,
   "total_tax_paid": 0,
@@ -106,6 +106,6 @@
   "take_profit_pct": 10,
   "stop_loss_pct": 15
  },
- "updated_at": "2027-01-01T10:37:50+05:30",
+ "updated_at": "2027-01-01T10:51:04+05:30",
  "tg_offset": 912526898
 }
